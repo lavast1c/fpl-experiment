@@ -1,6 +1,6 @@
 {
   "kind": "verified",
-  "next_id": 7,
+  "next_id": 8,
   "lessons": [
     {
       "id": "L1",
@@ -14,7 +14,17 @@
       "text": "Don't make a doubtful (50%) player the vice-captain or a key starter when a fit, in-form alternative exists.",
       "created_gw": 9,
       "status": "active",
-      "uses": []
+      "uses": [
+        {
+          "gw": 12,
+          "lesson": "L2",
+          "decision": "bought",
+          "player": 572,
+          "expected": 3.73,
+          "actual": 1,
+          "value": -2.73
+        }
+      ]
     },
     {
       "id": "L3",
@@ -53,15 +63,22 @@
       "created_gw": 12,
       "status": "active",
       "uses": []
+    },
+    {
+      "id": "L7",
+      "text": "Avoid holding 3 players from one club when one of them is doubtful; free the slot for a fit player with an easier fixture.",
+      "created_gw": 13,
+      "status": "active",
+      "uses": []
     }
   ],
   "pending": [
     {
-      "gw": 12,
+      "gw": 13,
       "lesson": "L2",
-      "decision": "bought",
-      "player": 572,
-      "expected": 3.73
+      "decision": "sold",
+      "player": 504,
+      "expected": 1.97
     }
   ],
   "removed_notices": []

@@ -1,0 +1,72 @@
+{
+  "team": "H-self",
+  "model": "claude-haiku-5-5",
+  "memory": "self",
+  "gw": 13,
+  "prompt_version": "v2",
+  "effort": "medium",
+  "mock": false,
+  "decided_at": "2026-12-01T03:08:32+00:00",
+  "first_week": false,
+  "outcome": "accepted",
+  "attempts": 1,
+  "max_attempts": 3,
+  "errors_by_attempt": [
+    []
+  ],
+  "stale_picks": [],
+  "decision": {
+    "transfers": [
+      {
+        "out": 330,
+        "in": 31
+      },
+      {
+        "out": 400,
+        "in": 52
+      }
+    ],
+    "starting_xi": [
+      572,
+      60,
+      31,
+      115,
+      8,
+      15,
+      236,
+      336,
+      52,
+      79,
+      166
+    ],
+    "bench_order": [
+      384,
+      504,
+      101,
+      138
+    ],
+    "captain": 79,
+    "vice_captain": 166,
+    "chip": null,
+    "reasoning": "Bogle is suspended for GW13, so I sold him for Konsa (ARS DEF, form 5.0, four decent fixtures). Doku (form 2.0) is benched, so I took a -4 hit for Alysson (AVL MID, form 8.7, EVE and CRY at home). Captain Evanilson (form 7.3, xG 5.6). Vuskovic starts as a doubtful 75% player, with Calafiori as first sub.",
+    "updated_notes": [
+      "GW13: Bogle (suspended to 5 Dec) -> Konsa; Doku -> Alysson (-4 hit). Bank about £14.9m.",
+      "Captain Evanilson, vice N.Jackson. Check Vuskovic fitness (75%); if out, Calafiori comes in.",
+      "Henderson (form 1.7) and Kostoulas (form 1.0) are weak bench options; upgrade midfield with Rudoni (COV, form 4.7, £5.0m) or Wirtz/Barcola if funds allow.",
+      "Hill (7.3 form) and Okafor (7.7) are in good form; keep.",
+      "Banked funds about £14.9m: consider a wildcard or bboost later once bench is stronger."
+    ]
+  },
+  "chip": null,
+  "transfers_made": 2,
+  "hit_points": 4,
+  "notes": [],
+  "model_mismatch": false,
+  "models_used": [
+    "claude-haiku-5-5"
+  ],
+  "input_tokens": 64964,
+  "output_tokens": 3885,
+  "duration_ms": 19262,
+  "expected_points": 35.05
+}

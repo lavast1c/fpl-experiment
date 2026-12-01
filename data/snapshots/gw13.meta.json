@@ -1,0 +1,16 @@
+{
+  "gw": 13,
+  "season": "2026-27",
+  "built_at": "2026-12-01T03:08:02+00:00",
+  "filter": "all",
+  "players_in_game": 675,
+  "players_in_snapshot": 675,
+  "chars": 75872,
+  "est_tokens": 21678,
+  "token_method": "characters / 3.5 (estimate)",
+  "fixtures_ahead": 3,
+  "sources": {
+    "bootstrap": "gw13/bootstrap-static_20261201T030753Z.json.gz",
+    "fixtures": "gw13/fixtures_20261201T030759Z.json.gz"
+  }
+}

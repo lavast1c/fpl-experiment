@@ -1,0 +1,72 @@
+{
+  "team": "H-verified",
+  "model": "claude-haiku-5-5",
+  "memory": "verified",
+  "gw": 13,
+  "prompt_version": "v2",
+  "effort": "medium",
+  "mock": false,
+  "decided_at": "2026-12-01T03:08:44+00:00",
+  "first_week": false,
+  "outcome": "accepted",
+  "attempts": 1,
+  "max_attempts": 3,
+  "errors_by_attempt": [
+    []
+  ],
+  "stale_picks": [],
+  "decision": {
+    "transfers": [
+      {
+        "out": 330,
+        "in": 334,
+        "out_lesson_ids": [],
+        "in_lesson_ids": []
+      }
+    ],
+    "starting_xi": [
+      384,
+      8,
+      60,
+      115,
+      504,
+      45,
+      236,
+      366,
+      427,
+      79,
+      411
+    ],
+    "bench_order": [
+      572,
+      334,
+      400,
+      138
+    ],
+    "captain": 411,
+    "vice_captain": 79,
+    "chip": null,
+    "reasoning": "Bogle is suspended until 5 Dec, so he misses GW13; sold him for Muharemović (LEE, 5.2, strong form and xG, affordable from the £5.4m bank). Vuskovic is 75% fit and Muharemović covers him as first outfield sub. Haaland captained at home to LEE with 8.46 xG, Evanilson vice. Kept the rest of the XI.",
+    "lessons": {
+      "keep": [
+        "L1"
+      ],
+      "new": [
+        "Sell players suspended beyond the next gameweek before the deadline, as with Bogle (suspended until 5 Dec)."
+      ]
+    },
+    "captain_lesson_ids": []
+  },
+  "chip": null,
+  "transfers_made": 1,
+  "hit_points": 0,
+  "notes": [],
+  "model_mismatch": false,
+  "models_used": [
+    "claude-haiku-5-5"
+  ],
+  "input_tokens": 65167,
+  "output_tokens": 2462,
+  "duration_ms": 12172,
+  "expected_points": 40.33
+}

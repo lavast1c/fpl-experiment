@@ -348,8 +348,8 @@
           "id": "L2",
           "text": "Don't make a doubtful (50%) player the vice-captain or a key starter when a fit, in-form alternative exists.",
           "status": "active",
-          "uses": 0,
-          "average": null
+          "uses": 1,
+          "average": -2.73
         },
         {
           "id": "L3",
@@ -361,6 +361,20 @@
         {
           "id": "L4",
           "text": "When a midfielder's form falls well below his ppg and he has a tough fixture next, swap him for an in-form, nailed player with easier fixtures rather than waiting for him to recover.",
+          "status": "active",
+          "uses": 0,
+          "average": null
+        },
+        {
+          "id": "L5",
+          "text": "Keep a backup goalkeeper who actually starts for his club; a third-choice keeper on the bench gives no cover when the first-choice keeper is doubtful.",
+          "status": "active",
+          "uses": 0,
+          "average": null
+        },
+        {
+          "id": "L6",
+          "text": "When the premium captain faces a difficulty-5 away fixture, consider captaining an in-form player who has an easy fixture instead.",
           "status": "active",
           "uses": 0,
           "average": null
