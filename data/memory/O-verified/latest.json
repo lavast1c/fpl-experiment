@@ -1,6 +1,6 @@
 {
   "kind": "verified",
-  "next_id": 8,
+  "next_id": 9,
   "lessons": [
     {
       "id": "L1",
@@ -23,6 +23,15 @@
           "expected": 3.73,
           "actual": 1,
           "value": -2.73
+        },
+        {
+          "gw": 13,
+          "lesson": "L2",
+          "decision": "sold",
+          "player": 504,
+          "expected": 1.97,
+          "actual": 5,
+          "value": -3.03
         }
       ]
     },
@@ -70,15 +79,29 @@
       "created_gw": 13,
       "status": "active",
       "uses": []
+    },
+    {
+      "id": "L8",
+      "text": "Start the goalkeeper with the easier fixture each week when both keepers are nailed starters.",
+      "created_gw": 14,
+      "status": "active",
+      "uses": []
     }
   ],
   "pending": [
     {
-      "gw": 13,
-      "lesson": "L2",
+      "gw": 14,
+      "lesson": "L4",
       "decision": "sold",
-      "player": 504,
-      "expected": 1.97
+      "player": 40,
+      "expected": 3.27
+    },
+    {
+      "gw": 14,
+      "lesson": "L3",
+      "decision": "bought",
+      "player": 453,
+      "expected": 3.56
     }
   ],
   "removed_notices": []

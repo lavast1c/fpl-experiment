@@ -1,0 +1,61 @@
+{
+  "team": "H-none",
+  "model": "claude-haiku-5-5",
+  "memory": "none",
+  "gw": 14,
+  "prompt_version": "v2",
+  "effort": "medium",
+  "mock": false,
+  "decided_at": "2026-12-04T15:08:04+00:00",
+  "first_week": false,
+  "outcome": "accepted",
+  "attempts": 1,
+  "max_attempts": 3,
+  "errors_by_attempt": [
+    []
+  ],
+  "stale_picks": [],
+  "decision": {
+    "transfers": [
+      {
+        "out": 90,
+        "in": 87
+      }
+    ],
+    "starting_xi": [
+      385,
+      8,
+      115,
+      504,
+      87,
+      236,
+      400,
+      427,
+      79,
+      166,
+      411
+    ],
+    "bench_order": [
+      572,
+      31,
+      156,
+      101
+    ],
+    "captain": 411,
+    "vice_captain": 79,
+    "chip": null,
+    "reasoning": "Hickey is injured (expected back 5 Dec), so I replace him with Ajer, who is in strong form (6.0) and shares his club, keeping the BRE count legal. The rest of the XI is unchanged. Haaland captains against BRE, with Evanilson as vice-captain given his form (6.0) and home fixture against HUL. I hold the chips for now, and Neto (3.8 form) is ahead of Henderson on the bench."
+  },
+  "chip": null,
+  "transfers_made": 1,
+  "hit_points": 0,
+  "notes": [],
+  "model_mismatch": false,
+  "models_used": [
+    "claude-haiku-5-5"
+  ],
+  "input_tokens": 64332,
+  "output_tokens": 1716,
+  "duration_ms": 8626,
+  "expected_points": 41.2
+}

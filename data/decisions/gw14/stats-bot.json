@@ -1,0 +1,57 @@
+{
+  "team": "stats-bot",
+  "model": "rule-based",
+  "memory": "none",
+  "gw": 14,
+  "mock": false,
+  "decided_at": "2026-12-04T15:09:43+00:00",
+  "first_week": false,
+  "outcome": "accepted",
+  "attempts": 1,
+  "max_attempts": 1,
+  "errors_by_attempt": [
+    []
+  ],
+  "stale_picks": [],
+  "decision": {
+    "transfers": [
+      {
+        "out": 427,
+        "in": 124
+      }
+    ],
+    "starting_xi": [
+      385,
+      566,
+      4,
+      112,
+      68,
+      426,
+      411,
+      79,
+      249,
+      124,
+      31
+    ],
+    "bench_order": [
+      572,
+      261,
+      290,
+      176
+    ],
+    "captain": 68,
+    "vice_captain": 411,
+    "chip": null,
+    "reasoning": "Rule-based: ranks players by the experiment's expected points (next 3 gameweeks for transfers, next gameweek for the lineup)."
+  },
+  "chip": null,
+  "transfers_made": 1,
+  "hit_points": 0,
+  "notes": [],
+  "model_mismatch": false,
+  "models_used": [],
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "duration_ms": 0,
+  "expected_points": 48.04
+}

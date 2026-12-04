@@ -2,7 +2,6 @@
   "team_id": "stats-bot",
   "squad": {
     "411": 157,
-    "427": 78,
     "79": 61,
     "249": 57,
     "68": 62,
@@ -15,33 +14,34 @@
     "385": 50,
     "290": 45,
     "572": 47,
-    "112": 53
+    "112": 53,
+    "124": 64
   },
-  "bank": 1,
+  "bank": 14,
   "free_transfers": 1,
   "chips_used": [],
   "lineup": {
     "starting_xi": [
-      572,
-      112,
-      4,
+      385,
       566,
+      4,
+      112,
       68,
       426,
       411,
       79,
       249,
-      31,
-      427
+      124,
+      31
     ],
     "bench_order": [
-      385,
+      572,
       261,
       290,
       176
     ],
-    "captain": 411,
-    "vice_captain": 68
+    "captain": 68,
+    "vice_captain": 411
   },
   "free_hit_backup": null,
   "has_squad": true

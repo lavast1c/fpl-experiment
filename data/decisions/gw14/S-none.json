@@ -1,0 +1,56 @@
+{
+  "team": "S-none",
+  "model": "claude-sonnet-5-5",
+  "memory": "none",
+  "gw": 14,
+  "prompt_version": "v2",
+  "effort": "medium",
+  "mock": false,
+  "decided_at": "2026-12-04T15:08:40+00:00",
+  "first_week": false,
+  "outcome": "accepted",
+  "attempts": 1,
+  "max_attempts": 3,
+  "errors_by_attempt": [
+    []
+  ],
+  "stale_picks": [],
+  "decision": {
+    "transfers": [],
+    "starting_xi": [
+      250,
+      8,
+      112,
+      115,
+      504,
+      124,
+      156,
+      399,
+      79,
+      379,
+      411
+    ],
+    "bench_order": [
+      572,
+      173,
+      427,
+      101
+    ],
+    "captain": 411,
+    "vice_captain": 379,
+    "chip": null,
+    "reasoning": "Squad is fit and in form, so no transfers; I'm saving the free transfers. Haaland is captain, with Isak as vice. No chip this week."
+  },
+  "chip": null,
+  "transfers_made": 0,
+  "hit_points": 0,
+  "notes": [],
+  "model_mismatch": false,
+  "models_used": [
+    "claude-sonnet-5-5"
+  ],
+  "input_tokens": 64306,
+  "output_tokens": 586,
+  "duration_ms": 4842,
+  "expected_points": 39.57
+}

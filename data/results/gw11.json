@@ -134,6 +134,13 @@
           "status": "active",
           "uses": 0,
           "average": null
+        },
+        {
+          "id": "L2",
+          "text": "Sell players suspended beyond the next gameweek before the deadline, as with Bogle (suspended until 5 Dec).",
+          "status": "active",
+          "uses": 0,
+          "average": null
         }
       ],
       "rank": 9,
@@ -397,8 +404,8 @@
           "id": "L2",
           "text": "Don't make a doubtful (50%) player the vice-captain or a key starter when a fit, in-form alternative exists.",
           "status": "active",
-          "uses": 1,
-          "average": -2.73
+          "uses": 2,
+          "average": -2.88
         },
         {
           "id": "L3",
@@ -424,6 +431,13 @@
         {
           "id": "L6",
           "text": "When the premium captain faces a difficulty-5 away fixture, consider captaining an in-form player who has an easy fixture instead.",
+          "status": "active",
+          "uses": 0,
+          "average": null
+        },
+        {
+          "id": "L7",
+          "text": "Avoid holding 3 players from one club when one of them is doubtful; free the slot for a fit player with an easier fixture.",
           "status": "active",
           "uses": 0,
           "average": null

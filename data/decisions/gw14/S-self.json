@@ -1,0 +1,66 @@
+{
+  "team": "S-self",
+  "model": "claude-sonnet-5-5",
+  "memory": "self",
+  "gw": 14,
+  "prompt_version": "v2",
+  "effort": "medium",
+  "mock": false,
+  "decided_at": "2026-12-04T15:08:46+00:00",
+  "first_week": false,
+  "outcome": "accepted",
+  "attempts": 1,
+  "max_attempts": 3,
+  "errors_by_attempt": [
+    []
+  ],
+  "stale_picks": [],
+  "decision": {
+    "transfers": [
+      {
+        "out": 427,
+        "in": 366
+      }
+    ],
+    "starting_xi": [
+      572,
+      8,
+      112,
+      115,
+      504,
+      124,
+      366,
+      399,
+      79,
+      379,
+      411
+    ],
+    "bench_order": [
+      250,
+      173,
+      156,
+      101
+    ],
+    "captain": 411,
+    "vice_captain": 379,
+    "chip": null,
+    "reasoning": "Swap out-of-form Mbeumo for in-form Wirtz (form 11) using bank. Keep 3 free transfers saved. Haaland captain, Isak vice. No chip yet; bench still weak for bench boost.",
+    "updated_notes": [
+      "GW14: Mbeumo->Wirtz. 3 FT saved. No chips used yet.",
+      "Bench weak (Leno, Thomas, Neto, Henderson); consider wildcard/bboost before GW19.",
+      "Haaland captain default."
+    ]
+  },
+  "chip": null,
+  "transfers_made": 1,
+  "hit_points": 0,
+  "notes": [],
+  "model_mismatch": false,
+  "models_used": [
+    "claude-sonnet-5-5"
+  ],
+  "input_tokens": 64983,
+  "output_tokens": 784,
+  "duration_ms": 6297,
+  "expected_points": 40.63
+}
