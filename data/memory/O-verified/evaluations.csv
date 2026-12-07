@@ -2,3 +2,5 @@ gw,lesson,decision,player,expected,actual,value
 11,L3,bought,366,4.08,14,9.92
 12,L2,bought,572,3.73,1,-2.73
 13,L2,sold,504,1.97,5,-3.03
+14,L4,sold,40,3.27,3,0.27
+14,L3,bought,453,3.56,2,-1.56
