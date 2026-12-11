@@ -1,0 +1,127 @@
+{
+  "kind": "verified",
+  "next_id": 9,
+  "lessons": [
+    {
+      "id": "L1",
+      "text": "Sell players who are injured with no return date (status i) right away rather than waiting; a flagged starter who plays 0 minutes wastes points and the vice-captain slot.",
+      "created_gw": 9,
+      "status": "active",
+      "uses": []
+    },
+    {
+      "id": "L2",
+      "text": "Don't make a doubtful (50%) player the vice-captain or a key starter when a fit, in-form alternative exists.",
+      "created_gw": 9,
+      "status": "active",
+      "uses": [
+        {
+          "gw": 12,
+          "lesson": "L2",
+          "decision": "bought",
+          "player": 572,
+          "expected": 3.73,
+          "actual": 1,
+          "value": -2.73
+        },
+        {
+          "gw": 13,
+          "lesson": "L2",
+          "decision": "sold",
+          "player": 504,
+          "expected": 1.97,
+          "actual": 5,
+          "value": -3.03
+        }
+      ]
+    },
+    {
+      "id": "L3",
+      "text": "Prefer nailed 90-minute players over rotation-prone stars (low minutes per game) when choosing similarly priced midfielders.",
+      "created_gw": 10,
+      "status": "active",
+      "uses": [
+        {
+          "gw": 11,
+          "lesson": "L3",
+          "decision": "bought",
+          "player": 366,
+          "expected": 4.08,
+          "actual": 14,
+          "value": 9.92
+        },
+        {
+          "gw": 14,
+          "lesson": "L3",
+          "decision": "bought",
+          "player": 453,
+          "expected": 3.56,
+          "actual": 2,
+          "value": -1.56
+        }
+      ]
+    },
+    {
+      "id": "L4",
+      "text": "When a midfielder's form falls well below his ppg and he has a tough fixture next, swap him for an in-form, nailed player with easier fixtures rather than waiting for him to recover.",
+      "created_gw": 11,
+      "status": "active",
+      "uses": [
+        {
+          "gw": 14,
+          "lesson": "L4",
+          "decision": "sold",
+          "player": 40,
+          "expected": 3.27,
+          "actual": 3,
+          "value": 0.27
+        }
+      ]
+    },
+    {
+      "id": "L5",
+      "text": "Keep a backup goalkeeper who actually starts for his club; a third-choice keeper on the bench gives no cover when the first-choice keeper is doubtful.",
+      "created_gw": 12,
+      "status": "active",
+      "uses": []
+    },
+    {
+      "id": "L6",
+      "text": "When the premium captain faces a difficulty-5 away fixture, consider captaining an in-form player who has an easy fixture instead.",
+      "created_gw": 12,
+      "status": "active",
+      "uses": []
+    },
+    {
+      "id": "L7",
+      "text": "Avoid holding 3 players from one club when one of them is doubtful; free the slot for a fit player with an easier fixture.",
+      "created_gw": 13,
+      "status": "active",
+      "uses": []
+    },
+    {
+      "id": "L8",
+      "text": "Start the goalkeeper with the easier fixture each week when both keepers are nailed starters.",
+      "created_gw": 14,
+      "status": "active",
+      "uses": []
+    }
+  ],
+  "pending": [
+    {
+      "gw": 15,
+      "lesson": "L4",
+      "decision": "sold",
+      "player": 261,
+      "expected": 3.58
+    },
+    {
+      "gw": 15,
+      "lesson": "L3",
+      "decision": "bought",
+      "player": 480,
+      "expected": 4.81
+    }
+  ],
+  "removed_notices": []
+}

@@ -13,35 +13,35 @@
     "411": 157,
     "79": 63,
     "385": 50,
-    "166": 72,
     "31": 49,
-    "87": 46
+    "87": 46,
+    "346": 63
   },
-  "bank": 17,
+  "bank": 25,
   "free_transfers": 1,
   "chips_used": [],
   "lineup": {
     "starting_xi": [
       385,
       8,
+      87,
       115,
       504,
-      87,
       236,
       400,
       427,
       79,
-      166,
+      346,
       411
     ],
     "bench_order": [
       572,
-      31,
       156,
+      31,
       101
     ],
     "captain": 411,
-    "vice_captain": 79
+    "vice_captain": 346
   },
   "free_hit_backup": null,
   "has_squad": true

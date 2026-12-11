@@ -1,0 +1,77 @@
+{
+  "attempt": 1,
+  "retry_text": "",
+  "model_requested": "claude-opus-5-5",
+  "command": [
+    "/opt/node22/bin/claude",
+    "-p",
+    "--model",
+    "claude-opus-5-5",
+    "--effort",
+    "medium",
+    "--output-format",
+    "json",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--safe-mode",
+    "--no-session-persistence",
+    "--disable-slash-commands",
+    "--permission-mode",
+    "dontAsk",
+    "--system-prompt",
+    "<358 characters>",
+    "--json-schema",
+    "<730 characters>"
+  ],
+  "duration_ms": 10267,
+  "raw_stdout": "{\"duration_api_ms\":9619,\"stop_reason\":\"tool_use\",\"session_id\":\"161134fe-56ed-4c05-8573-a09fdbb1de78\",\"total_cost_usd\":0.535604,\"usage\":{\"input_tokens\":2,\"cache_creation_input_tokens\":64537,\"cache_read_input_tokens\":0,\"output_tokens\":965,\"output_tokens_details\":{\"thinking_tokens\":532},\"server_tool_use\":{\"web_search_requests\":0,\"web_fetch_requests\":0},\"service_tier\":\"standard\",\"cache_creation\":{\"ephemeral_1h_input_tokens\":64537,\"ephemeral_5m_input_tokens\":0},\"inference_geo\":\"global\",\"iterations\":[{\"input_tokens\":2,\"output_tokens\":965,\"cache_read_input_tokens\":0,\"cache_creation_input_tokens\":64537,\"cache_creation\":{\"ephemeral_5m_input_tokens\":0,\"ephemeral_1h_input_tokens\":64537},\"type\":\"message\"}],\"speed\":\"standard\",\"fallback_credit\":null},\"modelUsage\":{\"claude-opus-5-5\":{\"inputTokens\":2,\"outputTokens\":965,\"cacheReadInputTokens\":0,\"cacheCreationInputTokens\":64537,\"webSearchRequests\":0,\"costUSD\":0.535604,\"contextWindow\":1000000,\"maxOutputTokens\":128000,\"thinkingTokens\":532,\"cacheCreationEphemeral5mInputTokens\":0,\"cacheCreationEphemeral1hInputTokens\":64537,\"canonicalModel\":\"claude-opus-5-5\",\"provider\":\"firstParty\",\"costBasis\":\"list\"}},\"permission_denials\":[],\"terminal_reason\":\"completed\",\"fast_mode_state\":\"off\",\"fast_mode_disabled_reason\":\"sdk_opt_in_required\",\"subagent_stats\":{\"spawned\":0,\"requested\":{\"background\":0,\"foreground\":0,\"unset\":0},\"started_in_background\":0,\"max_depth\":0,\"spawned_by_subagents\":0,\"completed\":0,\"failed\":0,\"killed\":{\"parent\":0,\"user\":0,\"system\":0},\"refused\":{\"depth_limit\":0,\"concurrency_limit\":0,\"budget\":0},\"by_type\":{}},\"safety_stops\":0,\"is_error\":false,\"num_turns\":2,\"subtype\":\"success\",\"api_error_status\":null,\"result\":\"{\\\"transfers\\\":[{\\\"out\\\":261,\\\"in\\\":453}],\\\"starting_xi\\\":[1,115,504,60,366,480,124,453,68,411,166],\\\"bench_order\\\":[572,79,173,175],\\\"captain\\\":411,\\\"vice_captain\\\":366,\\\"chip\\\":null,\\\"reasoning\\\":\\\"I used the free transfer to swap Iwobi, a bench player in poor form (1.5), for Barnes (form 8.2, 4.71 xG), who plays Ipswich away. That leaves £1.0m in the bank. Haaland is captain at home to Chelsea and Wirtz (form 8.2) is vice-captain. I'm playing 3-5-2 and starting N.Jackson at Coventry (difficulty 2) over Evanilson, who is away at Arsenal (difficulty 5). I'm keeping the chips for better weeks.\\\"}\",\"structured_output\":{\"transfers\":[{\"out\":261,\"in\":453}],\"starting_xi\":[1,115,504,60,366,480,124,453,68,411,166],\"bench_order\":[572,79,173,175],\"captain\":411,\"vice_captain\":366,\"chip\":null,\"reasoning\":\"I used the free transfer to swap Iwobi, a bench player in poor form (1.5), for Barnes (form 8.2, 4.71 xG), who plays Ipswich away. That leaves £1.0m in the bank. Haaland is captain at home to Chelsea and Wirtz (form 8.2) is vice-captain. I'm playing 3-5-2 and starting N.Jackson at Coventry (difficulty 2) over Evanilson, who is away at Arsenal (difficulty 5). I'm keeping the chips for better weeks.\"},\"ttft_ms\":6500,\"type\":\"result\",\"duration_ms\":9669,\"uuid\":\"eef99dfb-52e8-4943-b78c-f4a75c941013\",\"ttft_stream_ms\":1378,\"time_to_request_ms\":49,\"time_to_request_phases_ms\":{\"other\":2,\"system_prompt\":0,\"resume_other\":0,\"process_user_input\":2,\"input_attachments\":2,\"input_hooks\":0,\"conversation_append\":0,\"tool_pool_refresh\":1,\"init_message\":0,\"init_frame_send\":1,\"engine_pickup\":0,\"loop_entry\":3,\"message_prep\":1,\"model_config_wait\":29,\"autocompact\":1,\"request_announcements\":3,\"query_setup\":0,\"model_gates\":0,\"tool_schema_build\":1,\"message_normalization\":0,\"client_creation\":1,\"request_build\":2},\"turn_start_resume_kind\":\"none\",\"process_turn_index\":0,\"time_to_request_loop_lag_ms\":0,\"time_to_request_cpu_ms\":44,\"time_to_request_major_faults\":1,\"process_rss_mib_turn_start\":114,\"process_anon_mib_turn_start\":32,\"process_rss_mib_result\":121,\"process_anon_mib_result\":31,\"process_peak_rss_mib\":124,\"process_cpu_ms_turn\":137,\"process_wall_ms_turn\":9668,\"tool_pool_build_count\":3,\"tool_pool_build_lapsed_count\":0,\"tool_pool_moved_at_lapse_count\":0,\"tool_pool_limit_ms\":30000,\"process_cpu_ms_streaming\":65,\"process_wall_ms_streaming\":8288,\"main_stream_count\":1,\"main_stream_event_count\":63,\"main_stream_chunk_count\":55,\"process_turn_states\":{\"main_stream\":{\"cpu_ms\":65,\"wall_ms\":8288,\"entries\":1},\"first_event_wait\":{\"cpu_ms\":24,\"wall_ms\":1328,\"entries\":1},\"before_first_request\":{\"cpu_ms\":45,\"wall_ms\":49,\"entries\":1},\"after_last_request\":{\"cpu_ms\":3,\"wall_ms\":3,\"entries\":1}},\"input_attachments_detail\":{\"slowest_producer\":\"deferred_tools_delta\",\"slowest_producer_ms\":0,\"cpu_ms\":2,\"major_faults\":0,\"setup_ms\":0,\"prompt_producers_ms\":0,\"ambient_start_ms\":0,\"ambient_wait_ms\":0,\"render_ms\":0,\"producers\":46,\"token_counts\":0},\"tool_schema_build_detail\":{\"betas_ms\":0,\"waits_ms\":0,\"placement_ms\":0,\"render_ms\":1,\"after_ms\":0,\"other_ms\":0,\"tools\":1,\"new_schemas\":1},\"message_normalization_detail\":{\"before_ms\":0,\"normalize_ms\":0,\"images_ms\":0,\"post_process_ms\":0,\"after_ms\":0,\"other_ms\":0,\"messages\":8,\"wire_messages\":2},\"request_build_detail\":{\"records_ms\":0,\"system_ms\":0,\"headers_ms\":0,\"cache_break_record_ms\":1,\"plans_ms\":0,\"retry_setup_ms\":0,\"sent_build_ms\":0,\"record_attempt_ms\":0,\"other_ms\":1,\"sent_build_safety_context_ms\":0,\"sent_build_cache_breakpoints_ms\":0,\"sent_build_surrogate_scan_ms\":0},\"first_content_frame_ms\":1378,\"time_to_request_from_spawn_ms\":92744,\"warm_spare_claimed\":false,\"flag_fetch_kick\":\"not_asked_warm\",\"time_origin_ms\":1797001817335.5574,\"queued_turn_count\":0,\"result_index\":0,\"process_start_tuning\":0}\n",
+  "raw_stderr": "",
+  "answer_text": "{\"transfers\": [{\"out\": 261, \"in\": 453}], \"starting_xi\": [1, 115, 504, 60, 366, 480, 124, 453, 68, 411, 166], \"bench_order\": [572, 79, 173, 175], \"captain\": 411, \"vice_captain\": 366, \"chip\": null, \"reasoning\": \"I used the free transfer to swap Iwobi, a bench player in poor form (1.5), for Barnes (form 8.2, 4.71 xG), who plays Ipswich away. That leaves \\u00a31.0m in the bank. Haaland is captain at home to Chelsea and Wirtz (form 8.2) is vice-captain. I'm playing 3-5-2 and starting N.Jackson at Coventry (difficulty 2) over Evanilson, who is away at Arsenal (difficulty 5). I'm keeping the chips for better weeks.\"}",
+  "answer": {
+    "transfers": [
+      {
+        "out": 261,
+        "in": 453
+      }
+    ],
+    "starting_xi": [
+      1,
+      115,
+      504,
+      60,
+      366,
+      480,
+      124,
+      453,
+      68,
+      411,
+      166
+    ],
+    "bench_order": [
+      572,
+      79,
+      173,
+      175
+    ],
+    "captain": 411,
+    "vice_captain": 366,
+    "chip": null,
+    "reasoning": "I used the free transfer to swap Iwobi, a bench player in poor form (1.5), for Barnes (form 8.2, 4.71 xG), who plays Ipswich away. That leaves £1.0m in the bank. Haaland is captain at home to Chelsea and Wirtz (form 8.2) is vice-captain. I'm playing 3-5-2 and starting N.Jackson at Coventry (difficulty 2) over Evanilson, who is away at Arsenal (difficulty 5). I'm keeping the chips for better weeks."
+  },
+  "error": null,
+  "models_used": [
+    "claude-opus-5-5"
+  ],
+  "model_mismatch": false,
+  "input_tokens": 64539,
+  "cache_read_tokens": 0,
+  "cache_creation_tokens": 64537,
+  "output_tokens": 965,
+  "num_turns": 2,
+  "api_equivalent_usd": 0.535604,
+  "mock": false,
+  "errors": [],
+  "stale_picks": [],
+  "notes": []
+}

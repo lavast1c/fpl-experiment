@@ -1,0 +1,77 @@
+{
+  "attempt": 1,
+  "retry_text": "",
+  "model_requested": "claude-sonnet-5-5",
+  "command": [
+    "/opt/node22/bin/claude",
+    "-p",
+    "--model",
+    "claude-sonnet-5-5",
+    "--effort",
+    "medium",
+    "--output-format",
+    "json",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--safe-mode",
+    "--no-session-persistence",
+    "--disable-slash-commands",
+    "--permission-mode",
+    "dontAsk",
+    "--system-prompt",
+    "<358 characters>",
+    "--json-schema",
+    "<1217 characters>"
+  ],
+  "duration_ms": 4887,
+  "raw_stdout": "{\"duration_api_ms\":4258,\"stop_reason\":\"tool_use\",\"session_id\":\"1d5dcf64-603c-4cf3-b3f4-067701ac27e0\",\"total_cost_usd\":0.267886,\"usage\":{\"input_tokens\":2,\"cache_creation_input_tokens\":65518,\"cache_read_input_tokens\":0,\"output_tokens\":581,\"output_tokens_details\":{\"thinking_tokens\":217},\"server_tool_use\":{\"web_search_requests\":0,\"web_fetch_requests\":0},\"service_tier\":\"standard\",\"cache_creation\":{\"ephemeral_1h_input_tokens\":65518,\"ephemeral_5m_input_tokens\":0},\"inference_geo\":\"global\",\"iterations\":[{\"input_tokens\":2,\"output_tokens\":581,\"cache_read_input_tokens\":0,\"cache_creation_input_tokens\":65518,\"cache_creation\":{\"ephemeral_5m_input_tokens\":0,\"ephemeral_1h_input_tokens\":65518},\"type\":\"message\"}],\"speed\":\"standard\",\"fallback_credit\":null},\"modelUsage\":{\"claude-sonnet-5-5\":{\"inputTokens\":2,\"outputTokens\":581,\"cacheReadInputTokens\":0,\"cacheCreationInputTokens\":65518,\"webSearchRequests\":0,\"costUSD\":0.267886,\"contextWindow\":1000000,\"maxOutputTokens\":128000,\"thinkingTokens\":217,\"cacheCreationEphemeral5mInputTokens\":0,\"cacheCreationEphemeral1hInputTokens\":65518,\"canonicalModel\":\"claude-sonnet-5-5\",\"provider\":\"firstParty\",\"costBasis\":\"list\"}},\"permission_denials\":[],\"terminal_reason\":\"completed\",\"fast_mode_state\":\"off\",\"fast_mode_disabled_reason\":\"sdk_opt_in_required\",\"subagent_stats\":{\"spawned\":0,\"requested\":{\"background\":0,\"foreground\":0,\"unset\":0},\"started_in_background\":0,\"max_depth\":0,\"spawned_by_subagents\":0,\"completed\":0,\"failed\":0,\"killed\":{\"parent\":0,\"user\":0,\"system\":0},\"refused\":{\"depth_limit\":0,\"concurrency_limit\":0,\"budget\":0},\"by_type\":{}},\"safety_stops\":0,\"is_error\":false,\"num_turns\":2,\"subtype\":\"success\",\"api_error_status\":null,\"result\":\"{\\\"transfers\\\":[],\\\"starting_xi\\\":[572,8,112,115,504,68,124,399,79,166,411],\\\"bench_order\\\":[250,156,173,101],\\\"captain\\\":411,\\\"vice_captain\\\":79,\\\"chip\\\":null,\\\"reasoning\\\":\\\"Squad is solid with good fixtures for Brighton and Haaland at home. No clearly worthwhile upgrades, so I'm banking free transfers (up to 5). Haaland captain, Evanilson vice-captain.\\\",\\\"lessons\\\":{\\\"keep\\\":[],\\\"new\\\":[]},\\\"captain_lesson_ids\\\":[]}\",\"structured_output\":{\"transfers\":[],\"starting_xi\":[572,8,112,115,504,68,124,399,79,166,411],\"bench_order\":[250,156,173,101],\"captain\":411,\"vice_captain\":79,\"chip\":null,\"reasoning\":\"Squad is solid with good fixtures for Brighton and Haaland at home. No clearly worthwhile upgrades, so I'm banking free transfers (up to 5). Haaland captain, Evanilson vice-captain.\",\"lessons\":{\"keep\":[],\"new\":[]},\"captain_lesson_ids\":[]},\"ttft_ms\":2422,\"type\":\"result\",\"duration_ms\":4307,\"uuid\":\"7683d9bf-f531-42c4-8508-98b1b3e12f1d\",\"ttft_stream_ms\":696,\"time_to_request_ms\":49,\"time_to_request_phases_ms\":{\"other\":2,\"system_prompt\":0,\"resume_other\":0,\"process_user_input\":1,\"input_attachments\":2,\"input_hooks\":1,\"conversation_append\":0,\"tool_pool_refresh\":0,\"init_message\":0,\"init_frame_send\":1,\"engine_pickup\":0,\"loop_entry\":4,\"message_prep\":0,\"model_config_wait\":32,\"autocompact\":0,\"request_announcements\":3,\"query_setup\":0,\"model_gates\":0,\"tool_schema_build\":1,\"message_normalization\":0,\"client_creation\":1,\"request_build\":1},\"turn_start_resume_kind\":\"none\",\"process_turn_index\":0,\"time_to_request_loop_lag_ms\":0,\"time_to_request_cpu_ms\":38,\"time_to_request_major_faults\":0,\"process_rss_mib_turn_start\":113,\"process_anon_mib_turn_start\":32,\"process_rss_mib_result\":122,\"process_anon_mib_result\":32,\"process_peak_rss_mib\":125,\"process_cpu_ms_turn\":98,\"process_wall_ms_turn\":4307,\"tool_pool_build_count\":3,\"tool_pool_build_lapsed_count\":0,\"tool_pool_moved_at_lapse_count\":0,\"tool_pool_limit_ms\":30000,\"process_cpu_ms_streaming\":36,\"process_wall_ms_streaming\":3608,\"main_stream_count\":1,\"main_stream_event_count\":44,\"main_stream_chunk_count\":37,\"process_turn_states\":{\"main_stream\":{\"cpu_ms\":36,\"wall_ms\":3608,\"entries\":1},\"first_event_wait\":{\"cpu_ms\":20,\"wall_ms\":647,\"entries\":1},\"before_first_request\":{\"cpu_ms\":39,\"wall_ms\":49,\"entries\":1},\"after_last_request\":{\"cpu_ms\":3,\"wall_ms\":3,\"entries\":1}},\"input_attachments_detail\":{\"slowest_producer\":\"deferred_tools_delta\",\"slowest_producer_ms\":0,\"cpu_ms\":2,\"major_faults\":0,\"setup_ms\":0,\"prompt_producers_ms\":0,\"ambient_start_ms\":0,\"ambient_wait_ms\":0,\"render_ms\":0,\"producers\":46,\"token_counts\":0},\"tool_schema_build_detail\":{\"betas_ms\":0,\"waits_ms\":0,\"placement_ms\":0,\"render_ms\":0,\"after_ms\":0,\"other_ms\":1,\"tools\":1,\"new_schemas\":1},\"message_normalization_detail\":{\"before_ms\":0,\"normalize_ms\":0,\"images_ms\":0,\"post_process_ms\":0,\"after_ms\":0,\"other_ms\":0,\"messages\":8,\"wire_messages\":2},\"request_build_detail\":{\"records_ms\":0,\"system_ms\":0,\"headers_ms\":0,\"cache_break_record_ms\":1,\"plans_ms\":0,\"retry_setup_ms\":0,\"sent_build_ms\":0,\"record_attempt_ms\":0,\"other_ms\":0,\"sent_build_safety_context_ms\":0,\"sent_build_cache_breakpoints_ms\":0,\"sent_build_surrogate_scan_ms\":0},\"first_content_frame_ms\":696,\"time_to_request_from_spawn_ms\":87815,\"warm_spare_claimed\":false,\"flag_fetch_kick\":\"not_asked_warm\",\"time_origin_ms\":1797001812440.1116,\"queued_turn_count\":0,\"result_index\":0,\"process_start_tuning\":0}\n",
+  "raw_stderr": "",
+  "answer_text": "{\"transfers\": [], \"starting_xi\": [572, 8, 112, 115, 504, 68, 124, 399, 79, 166, 411], \"bench_order\": [250, 156, 173, 101], \"captain\": 411, \"vice_captain\": 79, \"chip\": null, \"reasoning\": \"Squad is solid with good fixtures for Brighton and Haaland at home. No clearly worthwhile upgrades, so I'm banking free transfers (up to 5). Haaland captain, Evanilson vice-captain.\", \"lessons\": {\"keep\": [], \"new\": []}, \"captain_lesson_ids\": []}",
+  "answer": {
+    "transfers": [],
+    "starting_xi": [
+      572,
+      8,
+      112,
+      115,
+      504,
+      68,
+      124,
+      399,
+      79,
+      166,
+      411
+    ],
+    "bench_order": [
+      250,
+      156,
+      173,
+      101
+    ],
+    "captain": 411,
+    "vice_captain": 79,
+    "chip": null,
+    "reasoning": "Squad is solid with good fixtures for Brighton and Haaland at home. No clearly worthwhile upgrades, so I'm banking free transfers (up to 5). Haaland captain, Evanilson vice-captain.",
+    "lessons": {
+      "keep": [],
+      "new": []
+    },
+    "captain_lesson_ids": []
+  },
+  "error": null,
+  "models_used": [
+    "claude-sonnet-5-5"
+  ],
+  "model_mismatch": false,
+  "input_tokens": 65520,
+  "cache_read_tokens": 0,
+  "cache_creation_tokens": 65518,
+  "output_tokens": 581,
+  "num_turns": 2,
+  "api_equivalent_usd": 0.267886,
+  "mock": false,
+  "errors": [],
+  "stale_picks": [],
+  "notes": []
+}

@@ -1,0 +1,89 @@
+{
+  "attempt": 1,
+  "retry_text": "",
+  "model_requested": "claude-haiku-5-5",
+  "command": [
+    "/opt/node22/bin/claude",
+    "-p",
+    "--model",
+    "claude-haiku-5-5",
+    "--effort",
+    "medium",
+    "--output-format",
+    "json",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--safe-mode",
+    "--no-session-persistence",
+    "--disable-slash-commands",
+    "--permission-mode",
+    "dontAsk",
+    "--system-prompt",
+    "<358 characters>",
+    "--json-schema",
+    "<812 characters>"
+  ],
+  "duration_ms": 15095,
+  "raw_stdout": "{\"duration_api_ms\":14429,\"stop_reason\":\"tool_use\",\"session_id\":\"415e73fb-b8cd-4567-aa13-3993780a4a26\",\"total_cost_usd\":0.0146513,\"usage\":{\"input_tokens\":2,\"cache_creation_input_tokens\":65333,\"cache_read_input_tokens\":0,\"output_tokens\":3169,\"output_tokens_details\":{\"thinking_tokens\":2534},\"server_tool_use\":{\"web_search_requests\":0,\"web_fetch_requests\":0},\"service_tier\":\"standard\",\"cache_creation\":{\"ephemeral_1h_input_tokens\":65333,\"ephemeral_5m_input_tokens\":0},\"inference_geo\":\"global\",\"iterations\":[{\"input_tokens\":2,\"output_tokens\":3169,\"cache_read_input_tokens\":0,\"cache_creation_input_tokens\":65333,\"cache_creation\":{\"ephemeral_5m_input_tokens\":0,\"ephemeral_1h_input_tokens\":65333},\"type\":\"message\"}],\"speed\":\"standard\",\"fallback_credit\":null},\"modelUsage\":{\"claude-haiku-5-5\":{\"inputTokens\":2,\"outputTokens\":3169,\"cacheReadInputTokens\":0,\"cacheCreationInputTokens\":65333,\"webSearchRequests\":0,\"costUSD\":0.0146513,\"contextWindow\":1000000,\"maxOutputTokens\":128000,\"thinkingTokens\":2534,\"cacheCreationEphemeral5mInputTokens\":0,\"cacheCreationEphemeral1hInputTokens\":65333,\"canonicalModel\":\"claude-haiku-5-5\",\"provider\":\"firstParty\",\"costBasis\":\"list\"}},\"permission_denials\":[],\"terminal_reason\":\"completed\",\"fast_mode_state\":\"off\",\"fast_mode_disabled_reason\":\"sdk_opt_in_required\",\"subagent_stats\":{\"spawned\":0,\"requested\":{\"background\":0,\"foreground\":0,\"unset\":0},\"started_in_background\":0,\"max_depth\":0,\"spawned_by_subagents\":0,\"completed\":0,\"failed\":0,\"killed\":{\"parent\":0,\"user\":0,\"system\":0},\"refused\":{\"depth_limit\":0,\"concurrency_limit\":0,\"budget\":0},\"by_type\":{}},\"safety_stops\":0,\"is_error\":false,\"num_turns\":2,\"subtype\":\"success\",\"api_error_status\":null,\"result\":\"{\\\"transfers\\\":[{\\\"out\\\":336,\\\"in\\\":453}],\\\"starting_xi\\\":[572,8,52,115,504,15,52,236,366,79,166],\\\"bench_order\\\":[384,31,52,138],\\\"captain\\\":366,\\\"vice_captain\\\":79,\\\"chip\\\":null,\\\"reasoning\\\":\\\"Okafor is injured (thigh, back around 1 Jan), so he must go. Barnes (form 8.2, 5.5 ppg) is the strongest affordable midfielder. Dewsbury-Hall (form 4.8, easier fixtures) starts over Alysson, who drops to the bench. Wirtz stays captain on a 3-match run; Evanilson is vice. Calafiori kept for easy ARS fixtures. Bank £11.3m.\\\",\\\"updated_notes\\\":[\\\"GW15: Okafor (thigh, back ~1 Jan) sold for Barnes (NEW, form 8.2).\\\",\\\"Starting XI now includes Dewsbury-Hall over Alysson (Alysson bench 3).\\\",\\\"Captain Wirtz, vice Evanilson. Bank ~£11.3m; 1 FT next week.\\\",\\\"Watch Calafiori form (0.8) if fixtures stay easy; Konsa (1.2) and Kostoulas (1.0) are weak bench options.\\\",\\\"Consider Haaland as captain if a suitable slot opens; keep wildcard/bboost for later GWs.\\\"]}\",\"structured_output\":{\"transfers\":[{\"out\":336,\"in\":453}],\"starting_xi\":[572,8,52,115,504,15,52,236,366,79,166],\"bench_order\":[384,31,52,138],\"captain\":366,\"vice_captain\":79,\"chip\":null,\"reasoning\":\"Okafor is injured (thigh, back around 1 Jan), so he must go. Barnes (form 8.2, 5.5 ppg) is the strongest affordable midfielder. Dewsbury-Hall (form 4.8, easier fixtures) starts over Alysson, who drops to the bench. Wirtz stays captain on a 3-match run; Evanilson is vice. Calafiori kept for easy ARS fixtures. Bank £11.3m.\",\"updated_notes\":[\"GW15: Okafor (thigh, back ~1 Jan) sold for Barnes (NEW, form 8.2).\",\"Starting XI now includes Dewsbury-Hall over Alysson (Alysson bench 3).\",\"Captain Wirtz, vice Evanilson. Bank ~£11.3m; 1 FT next week.\",\"Watch Calafiori form (0.8) if fixtures stay easy; Konsa (1.2) and Kostoulas (1.0) are weak bench options.\",\"Consider Haaland as captain if a suitable slot opens; keep wildcard/bboost for later GWs.\"]},\"ttft_ms\":12185,\"type\":\"result\",\"duration_ms\":14464,\"uuid\":\"5bad1280-046e-4b1a-b5eb-46898dd5dbe5\",\"ttft_stream_ms\":1122,\"time_to_request_ms\":35,\"time_to_request_phases_ms\":{\"other\":2,\"system_prompt\":0,\"resume_other\":0,\"process_user_input\":2,\"input_attachments\":2,\"input_hooks\":0,\"conversation_append\":1,\"tool_pool_refresh\":0,\"init_message\":1,\"init_frame_send\":0,\"engine_pickup\":0,\"loop_entry\":9,\"message_prep\":0,\"model_config_wait\":8,\"autocompact\":1,\"request_announcements\":4,\"query_setup\":0,\"model_gates\":0,\"tool_schema_build\":1,\"message_normalization\":0,\"client_creation\":2,\"request_build\":2},\"turn_start_resume_kind\":\"none\",\"process_turn_index\":0,\"time_to_request_loop_lag_ms\":0,\"time_to_request_cpu_ms\":49,\"time_to_request_major_faults\":1,\"process_rss_mib_turn_start\":114,\"process_anon_mib_turn_start\":33,\"process_rss_mib_result\":121,\"process_anon_mib_result\":31,\"process_peak_rss_mib\":125,\"process_cpu_ms_turn\":196,\"process_wall_ms_turn\":14464,\"tool_pool_build_count\":3,\"tool_pool_build_lapsed_count\":0,\"tool_pool_moved_at_lapse_count\":0,\"tool_pool_limit_ms\":30000,\"process_cpu_ms_streaming\":115,\"process_wall_ms_streaming\":13340,\"main_stream_count\":1,\"main_stream_event_count\":107,\"main_stream_chunk_count\":99,\"process_turn_states\":{\"main_stream\":{\"cpu_ms\":115,\"wall_ms\":13340,\"entries\":1},\"first_event_wait\":{\"cpu_ms\":29,\"wall_ms\":1086,\"entries\":1},\"before_first_request\":{\"cpu_ms\":49,\"wall_ms\":34,\"entries\":1},\"after_last_request\":{\"cpu_ms\":3,\"wall_ms\":4,\"entries\":1}},\"input_attachments_detail\":{\"slowest_producer\":\"deferred_tools_delta\",\"slowest_producer_ms\":1,\"cpu_ms\":2,\"major_faults\":0,\"setup_ms\":0,\"prompt_producers_ms\":0,\"ambient_start_ms\":0,\"ambient_wait_ms\":0,\"render_ms\":0,\"producers\":46,\"token_counts\":0},\"tool_schema_build_detail\":{\"betas_ms\":0,\"waits_ms\":0,\"placement_ms\":0,\"render_ms\":1,\"after_ms\":0,\"other_ms\":0,\"tools\":1,\"new_schemas\":1},\"message_normalization_detail\":{\"before_ms\":0,\"normalize_ms\":0,\"images_ms\":0,\"post_process_ms\":0,\"after_ms\":0,\"other_ms\":0,\"messages\":9,\"wire_messages\":2},\"request_build_detail\":{\"records_ms\":0,\"system_ms\":0,\"headers_ms\":0,\"cache_break_record_ms\":1,\"plans_ms\":0,\"retry_setup_ms\":0,\"sent_build_ms\":1,\"record_attempt_ms\":0,\"other_ms\":0,\"sent_build_safety_context_ms\":0,\"sent_build_cache_breakpoints_ms\":0,\"sent_build_surrogate_scan_ms\":0},\"first_content_frame_ms\":1122,\"time_to_request_from_spawn_ms\":36116,\"warm_spare_claimed\":false,\"flag_fetch_kick\":\"not_asked_warm\",\"time_origin_ms\":1797001760687.126,\"queued_turn_count\":0,\"result_index\":0,\"process_start_tuning\":0}\n",
+  "raw_stderr": "",
+  "answer_text": "{\"transfers\": [{\"out\": 336, \"in\": 453}], \"starting_xi\": [572, 8, 52, 115, 504, 15, 52, 236, 366, 79, 166], \"bench_order\": [384, 31, 52, 138], \"captain\": 366, \"vice_captain\": 79, \"chip\": null, \"reasoning\": \"Okafor is injured (thigh, back around 1 Jan), so he must go. Barnes (form 8.2, 5.5 ppg) is the strongest affordable midfielder. Dewsbury-Hall (form 4.8, easier fixtures) starts over Alysson, who drops to the bench. Wirtz stays captain on a 3-match run; Evanilson is vice. Calafiori kept for easy ARS fixtures. Bank \\u00a311.3m.\", \"updated_notes\": [\"GW15: Okafor (thigh, back ~1 Jan) sold for Barnes (NEW, form 8.2).\", \"Starting XI now includes Dewsbury-Hall over Alysson (Alysson bench 3).\", \"Captain Wirtz, vice Evanilson. Bank ~\\u00a311.3m; 1 FT next week.\", \"Watch Calafiori form (0.8) if fixtures stay easy; Konsa (1.2) and Kostoulas (1.0) are weak bench options.\", \"Consider Haaland as captain if a suitable slot opens; keep wildcard/bboost for later GWs.\"]}",
+  "answer": {
+    "transfers": [
+      {
+        "out": 336,
+        "in": 453
+      }
+    ],
+    "starting_xi": [
+      572,
+      8,
+      52,
+      115,
+      504,
+      15,
+      52,
+      236,
+      366,
+      79,
+      166
+    ],
+    "bench_order": [
+      384,
+      31,
+      52,
+      138
+    ],
+    "captain": 366,
+    "vice_captain": 79,
+    "chip": null,
+    "reasoning": "Okafor is injured (thigh, back around 1 Jan), so he must go. Barnes (form 8.2, 5.5 ppg) is the strongest affordable midfielder. Dewsbury-Hall (form 4.8, easier fixtures) starts over Alysson, who drops to the bench. Wirtz stays captain on a 3-match run; Evanilson is vice. Calafiori kept for easy ARS fixtures. Bank £11.3m.",
+    "updated_notes": [
+      "GW15: Okafor (thigh, back ~1 Jan) sold for Barnes (NEW, form 8.2).",
+      "Starting XI now includes Dewsbury-Hall over Alysson (Alysson bench 3).",
+      "Captain Wirtz, vice Evanilson. Bank ~£11.3m; 1 FT next week.",
+      "Watch Calafiori form (0.8) if fixtures stay easy; Konsa (1.2) and Kostoulas (1.0) are weak bench options.",
+      "Consider Haaland as captain if a suitable slot opens; keep wildcard/bboost for later GWs."
+    ]
+  },
+  "error": null,
+  "models_used": [
+    "claude-haiku-5-5"
+  ],
+  "model_mismatch": false,
+  "input_tokens": 65335,
+  "cache_read_tokens": 0,
+  "cache_creation_tokens": 65333,
+  "output_tokens": 3169,
+  "num_turns": 2,
+  "api_equivalent_usd": 0.0146513,
+  "mock": false,
+  "errors": [
+    {
+      "code": "XI_SIZE",
+      "message": "starting_xi must list 11 different player ids."
+    }
+  ],
+  "stale_picks": [],
+  "notes": []
+}

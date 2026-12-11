@@ -1,0 +1,61 @@
+{
+  "team": "S-verified",
+  "model": "claude-sonnet-5-5",
+  "memory": "verified",
+  "gw": 15,
+  "prompt_version": "v2",
+  "effort": "medium",
+  "mock": false,
+  "decided_at": "2026-12-11T15:10:17+00:00",
+  "first_week": false,
+  "outcome": "accepted",
+  "attempts": 1,
+  "max_attempts": 3,
+  "errors_by_attempt": [
+    []
+  ],
+  "stale_picks": [],
+  "decision": {
+    "transfers": [],
+    "starting_xi": [
+      572,
+      8,
+      112,
+      115,
+      504,
+      68,
+      124,
+      399,
+      79,
+      166,
+      411
+    ],
+    "bench_order": [
+      250,
+      156,
+      173,
+      101
+    ],
+    "captain": 411,
+    "vice_captain": 79,
+    "chip": null,
+    "reasoning": "Squad is solid with good fixtures for Brighton and Haaland at home. No clearly worthwhile upgrades, so I'm banking free transfers (up to 5). Haaland captain, Evanilson vice-captain.",
+    "lessons": {
+      "keep": [],
+      "new": []
+    },
+    "captain_lesson_ids": []
+  },
+  "chip": null,
+  "transfers_made": 0,
+  "hit_points": 0,
+  "notes": [],
+  "model_mismatch": false,
+  "models_used": [
+    "claude-sonnet-5-5"
+  ],
+  "input_tokens": 65520,
+  "output_tokens": 581,
+  "duration_ms": 4887,
+  "expected_points": 49.2
+}

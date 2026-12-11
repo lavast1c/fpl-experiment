@@ -1,0 +1,71 @@
+{
+  "team": "H-verified",
+  "model": "claude-haiku-5-5",
+  "memory": "verified",
+  "gw": 15,
+  "prompt_version": "v2",
+  "effort": "medium",
+  "mock": false,
+  "decided_at": "2026-12-11T15:09:59+00:00",
+  "first_week": false,
+  "outcome": "accepted",
+  "attempts": 1,
+  "max_attempts": 3,
+  "errors_by_attempt": [
+    []
+  ],
+  "stale_picks": [],
+  "decision": {
+    "transfers": [
+      {
+        "out": 427,
+        "in": 453,
+        "out_lesson_ids": [],
+        "in_lesson_ids": []
+      }
+    ],
+    "starting_xi": [
+      384,
+      8,
+      60,
+      115,
+      504,
+      366,
+      236,
+      400,
+      411,
+      249,
+      453
+    ],
+    "bench_order": [
+      572,
+      79,
+      334,
+      45
+    ],
+    "captain": 411,
+    "vice_captain": 366,
+    "chip": null,
+    "reasoning": "Mbeumo (form 2.0, tough CRY/ARS run) is sold for Barnes (form 8.2, 4.7 xG, NEW fixtures IPS A, BRE A, MCI H) using the free transfer and bank funds. Haaland stays captain on form 6.2 against CHE at home. Barry keeps his place on 9.2 xG. Wirtz is vice-captain on 8.2 form. Evanilson, the strongest forward on the bench, is first sub. Doku gets a start over Calafiori-style options on his fixtures.",
+    "lessons": {
+      "keep": [
+        "L1",
+        "L2"
+      ],
+      "new": []
+    },
+    "captain_lesson_ids": []
+  },
+  "chip": null,
+  "transfers_made": 1,
+  "hit_points": 0,
+  "notes": [],
+  "model_mismatch": false,
+  "models_used": [
+    "claude-haiku-5-5"
+  ],
+  "input_tokens": 65660,
+  "output_tokens": 3250,
+  "duration_ms": 16348,
+  "expected_points": 51.0
+}

@@ -1,0 +1,56 @@
+{
+  "team": "S-none",
+  "model": "claude-sonnet-5-5",
+  "memory": "none",
+  "gw": 15,
+  "prompt_version": "v2",
+  "effort": "medium",
+  "mock": false,
+  "decided_at": "2026-12-11T15:10:06+00:00",
+  "first_week": false,
+  "outcome": "accepted",
+  "attempts": 1,
+  "max_attempts": 3,
+  "errors_by_attempt": [
+    []
+  ],
+  "stale_picks": [],
+  "decision": {
+    "transfers": [],
+    "starting_xi": [
+      250,
+      8,
+      112,
+      115,
+      504,
+      124,
+      427,
+      399,
+      79,
+      379,
+      411
+    ],
+    "bench_order": [
+      572,
+      156,
+      173,
+      101
+    ],
+    "captain": 411,
+    "vice_captain": 379,
+    "chip": null,
+    "reasoning": "Squad is solid, so no transfers and the 5 free transfers stay banked. Haaland captain at home to Chelsea, Isak vice. Mbeumo starts over Neto: Man United face Crystal Palace (difficulty 2), while Chelsea are away at Man City (difficulty 5)."
+  },
+  "chip": null,
+  "transfers_made": 0,
+  "hit_points": 0,
+  "notes": [],
+  "model_mismatch": false,
+  "models_used": [
+    "claude-sonnet-5-5"
+  ],
+  "input_tokens": 129585,
+  "output_tokens": 777,
+  "duration_ms": 6953,
+  "expected_points": 48.21
+}

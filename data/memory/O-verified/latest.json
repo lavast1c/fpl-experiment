@@ -107,6 +107,21 @@
       "uses": []
     }
   ],
-  "pending": [],
+  "pending": [
+    {
+      "gw": 15,
+      "lesson": "L4",
+      "decision": "sold",
+      "player": 261,
+      "expected": 3.58
+    },
+    {
+      "gw": 15,
+      "lesson": "L3",
+      "decision": "bought",
+      "player": 480,
+      "expected": 4.81
+    }
+  ],
   "removed_notices": []
 }
