@@ -411,15 +411,15 @@
           "id": "L3",
           "text": "Prefer nailed 90-minute players over rotation-prone stars (low minutes per game) when choosing similarly priced midfielders.",
           "status": "active",
-          "uses": 2,
-          "average": 4.18
+          "uses": 3,
+          "average": 1.8499999999999999
         },
         {
           "id": "L4",
           "text": "When a midfielder's form falls well below his ppg and he has a tough fixture next, swap him for an in-form, nailed player with easier fixtures rather than waiting for him to recover.",
           "status": "active",
-          "uses": 1,
-          "average": 0.27
+          "uses": 2,
+          "average": 0.925
         },
         {
           "id": "L5",

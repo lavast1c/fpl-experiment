@@ -1,0 +1,13 @@
+team,gw,points,hit_points,net_points,captain,auto_subs,bench_points,chip
+H-none,15,60,0,60,411,1,10,
+H-self,15,77,0,77,366,0,22,
+H-verified,15,47,0,47,411,0,26,
+S-none,15,54,0,54,411,1,11,
+S-self,15,52,0,52,411,1,10,
+S-verified,15,77,0,77,411,1,2,
+O-none,15,68,0,68,411,0,11,
+O-self,15,69,0,69,411,1,0,
+O-verified,15,62,0,62,411,1,10,
+form-bot,15,56,0,56,366,0,15,
+crowd-bot,15,77,0,77,411,1,1,
+stats-bot,15,55,0,55,411,1,14,
