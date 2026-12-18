@@ -1,0 +1,70 @@
+{
+  "team": "O-self",
+  "model": "claude-opus-5-5",
+  "memory": "self",
+  "gw": 16,
+  "prompt_version": "v2",
+  "effort": "medium",
+  "mock": false,
+  "decided_at": "2026-12-18T12:11:09+00:00",
+  "first_week": false,
+  "outcome": "accepted",
+  "attempts": 1,
+  "max_attempts": 3,
+  "errors_by_attempt": [
+    []
+  ],
+  "stale_picks": [],
+  "decision": {
+    "transfers": [
+      {
+        "out": 497,
+        "in": 82
+      }
+    ],
+    "starting_xi": [
+      82,
+      115,
+      504,
+      112,
+      68,
+      124,
+      366,
+      453,
+      480,
+      411,
+      79
+    ],
+    "bench_order": [
+      572,
+      166,
+      173,
+      175
+    ],
+    "captain": 411,
+    "vice_captain": 366,
+    "chip": null,
+    "reasoning": "Dubravka never plays, so I'm swapping him for Kelleher (in form, with NEW at home then IPS and COV away). I can't add Verbruggen because I already have 3 BHA players. Kelleher starts this week because Tzolakis is away at MCI. Evanilson starts at home to COV ahead of Jackson, who is away at CHE. Haaland is captain for HUL at home. I'm keeping the wildcard because the squad is in good shape.",
+    "updated_notes": [
+      "GW16: Dubravka out, Kelleher (BRE) in. Bank was about £2.9m after the transfer.",
+      "GKs: Kelleher (NEW H, IPS A, COV A) and Tzolakis (HUL: LIV H, LEE H). Rotate by fixture. Both play, so bench boost is possible.",
+      "Chips left: wildcard, freehit, bboost (all expire after GW19). Bench boost when the bench has good fixtures, maybe GW17 (BRE at IPS, BOU at TOT). COV defenders are weak: improve them first.",
+      "Already have 3 BHA players (De Cuyper, Vuskovic, Groß), so I can't add another.",
+      "Van Hecke had an illness (75%). TOT fixtures: LIV(A), BOU(H), BHA(H).",
+      "Jackson (AVL) plays LEE(H) in GW17, so start him then. Evanilson plays TOT(A) then CRY(A).",
+      "Possible upgrades: Calvert-Lewin (LEE, has a knock), Hill (BOU DEF, form 7), Lewis-Potter/Dango (BRE)."
+    ]
+  },
+  "chip": null,
+  "transfers_made": 1,
+  "hit_points": 0,
+  "notes": [],
+  "model_mismatch": false,
+  "models_used": [
+    "claude-opus-5-5"
+  ],
+  "input_tokens": 65830,
+  "output_tokens": 1822,
+  "duration_ms": 18206,
+  "expected_points": 56.6
+}

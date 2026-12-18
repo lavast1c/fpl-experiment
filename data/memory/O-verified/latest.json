@@ -125,6 +125,14 @@
       "uses": []
     }
   ],
-  "pending": [],
+  "pending": [
+    {
+      "gw": 16,
+      "lesson": "L2",
+      "decision": "sold",
+      "player": 112,
+      "expected": 1.8
+    }
+  ],
   "removed_notices": []
 }

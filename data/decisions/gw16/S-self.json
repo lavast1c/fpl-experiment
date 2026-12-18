@@ -1,0 +1,61 @@
+{
+  "team": "S-self",
+  "model": "claude-sonnet-5-5",
+  "memory": "self",
+  "gw": 16,
+  "prompt_version": "v2",
+  "effort": "medium",
+  "mock": false,
+  "decided_at": "2026-12-18T12:10:23+00:00",
+  "first_week": false,
+  "outcome": "accepted",
+  "attempts": 1,
+  "max_attempts": 3,
+  "errors_by_attempt": [
+    []
+  ],
+  "stale_picks": [],
+  "decision": {
+    "transfers": [],
+    "starting_xi": [
+      572,
+      8,
+      115,
+      504,
+      124,
+      366,
+      399,
+      156,
+      79,
+      379,
+      411
+    ],
+    "bench_order": [
+      250,
+      112,
+      173,
+      101
+    ],
+    "captain": 411,
+    "vice_captain": 379,
+    "chip": null,
+    "reasoning": "No transfers. Neto starts after scoring 9 on the bench. Van Hecke is doubtful (75%) with a tough away game, so he is benched. Haaland captain.",
+    "updated_notes": [
+      "GW16: no transfers, 5 FT banked (capped). No chips used yet; first-half chips must be used by GW19.",
+      "Neto starts over Van Hecke (doubtful 75%). Haaland C, Isak VC.",
+      "Consider wildcard or bench boost before GW19; bench is weak."
+    ]
+  },
+  "chip": null,
+  "transfers_made": 0,
+  "hit_points": 0,
+  "notes": [],
+  "model_mismatch": false,
+  "models_used": [
+    "claude-sonnet-5-5"
+  ],
+  "input_tokens": 65561,
+  "output_tokens": 1063,
+  "duration_ms": 10733,
+  "expected_points": 52.94
+}

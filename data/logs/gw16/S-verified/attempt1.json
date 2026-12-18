@@ -1,0 +1,95 @@
+{
+  "attempt": 1,
+  "retry_text": "",
+  "model_requested": "claude-sonnet-5-5",
+  "command": [
+    "/opt/node22/bin/claude",
+    "-p",
+    "--model",
+    "claude-sonnet-5-5",
+    "--effort",
+    "medium",
+    "--output-format",
+    "json",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--safe-mode",
+    "--no-session-persistence",
+    "--disable-slash-commands",
+    "--permission-mode",
+    "dontAsk",
+    "--system-prompt",
+    "<358 characters>",
+    "--json-schema",
+    "<1217 characters>"
+  ],
+  "duration_ms": 8546,
+  "raw_stdout": "{\"duration_api_ms\":8043,\"stop_reason\":\"tool_use\",\"session_id\":\"ac362084-58ba-46a2-b722-40fc9b51e824\",\"total_cost_usd\":0.274512,\"usage\":{\"input_tokens\":2,\"cache_creation_input_tokens\":65997,\"cache_read_input_tokens\":0,\"output_tokens\":1052,\"output_tokens_details\":{\"thinking_tokens\":598},\"server_tool_use\":{\"web_search_requests\":0,\"web_fetch_requests\":0},\"service_tier\":\"standard\",\"cache_creation\":{\"ephemeral_1h_input_tokens\":65997,\"ephemeral_5m_input_tokens\":0},\"inference_geo\":\"global\",\"iterations\":[{\"input_tokens\":2,\"output_tokens\":1052,\"cache_read_input_tokens\":0,\"cache_creation_input_tokens\":65997,\"cache_creation\":{\"ephemeral_5m_input_tokens\":0,\"ephemeral_1h_input_tokens\":65997},\"type\":\"message\"}],\"speed\":\"standard\",\"fallback_credit\":null},\"modelUsage\":{\"claude-sonnet-5-5\":{\"inputTokens\":2,\"outputTokens\":1052,\"cacheReadInputTokens\":0,\"cacheCreationInputTokens\":65997,\"webSearchRequests\":0,\"costUSD\":0.274512,\"contextWindow\":1000000,\"maxOutputTokens\":128000,\"thinkingTokens\":598,\"cacheCreationEphemeral5mInputTokens\":0,\"cacheCreationEphemeral1hInputTokens\":65997,\"canonicalModel\":\"claude-sonnet-5-5\",\"provider\":\"firstParty\",\"costBasis\":\"list\"}},\"permission_denials\":[],\"terminal_reason\":\"completed\",\"fast_mode_state\":\"off\",\"fast_mode_disabled_reason\":\"sdk_opt_in_required\",\"subagent_stats\":{\"spawned\":0,\"requested\":{\"background\":0,\"foreground\":0,\"unset\":0},\"started_in_background\":0,\"max_depth\":0,\"spawned_by_subagents\":0,\"completed\":0,\"failed\":0,\"killed\":{\"parent\":0,\"user\":0,\"system\":0},\"refused\":{\"depth_limit\":0,\"concurrency_limit\":0,\"budget\":0},\"by_type\":{}},\"safety_stops\":0,\"is_error\":false,\"num_turns\":2,\"subtype\":\"success\",\"api_error_status\":null,\"result\":\"{\\\"transfers\\\":[{\\\"out\\\":572,\\\"in\\\":109,\\\"out_lesson_ids\\\":[],\\\"in_lesson_ids\\\":[]},{\\\"out\\\":112,\\\"in\\\":60,\\\"out_lesson_ids\\\":[],\\\"in_lesson_ids\\\":[]}],\\\"starting_xi\\\":[109,8,60,115,504,68,124,399,79,166,411],\\\"bench_order\\\":[250,156,173,101],\\\"captain\\\":411,\\\"vice_captain\\\":79,\\\"chip\\\":null,\\\"reasoning\\\":\\\"Swap Tzolakis (away at City) for Verbruggen (home vs Ipswich), and doubtful Van Hecke (away at Liverpool) for Hill (home vs Coventry). Haaland captain at home to Hull. Bench Neto as top outfield cover.\\\",\\\"lessons\\\":{\\\"keep\\\":[],\\\"new\\\":[]},\\\"captain_lesson_ids\\\":[]}\",\"structured_output\":{\"transfers\":[{\"out\":572,\"in\":109,\"out_lesson_ids\":[],\"in_lesson_ids\":[]},{\"out\":112,\"in\":60,\"out_lesson_ids\":[],\"in_lesson_ids\":[]}],\"starting_xi\":[109,8,60,115,504,68,124,399,79,166,411],\"bench_order\":[250,156,173,101],\"captain\":411,\"vice_captain\":79,\"chip\":null,\"reasoning\":\"Swap Tzolakis (away at City) for Verbruggen (home vs Ipswich), and doubtful Van Hecke (away at Liverpool) for Hill (home vs Coventry). Haaland captain at home to Hull. Bench Neto as top outfield cover.\",\"lessons\":{\"keep\":[],\"new\":[]},\"captain_lesson_ids\":[]},\"ttft_ms\":5979,\"type\":\"result\",\"duration_ms\":8103,\"uuid\":\"c0a68155-5e12-471f-a6bc-1f7f628c760e\",\"ttft_stream_ms\":1125,\"time_to_request_ms\":60,\"time_to_request_phases_ms\":{\"other\":3,\"system_prompt\":0,\"resume_other\":0,\"process_user_input\":1,\"input_attachments\":2,\"input_hooks\":0,\"conversation_append\":0,\"tool_pool_refresh\":1,\"init_message\":0,\"init_frame_send\":0,\"engine_pickup\":1,\"loop_entry\":4,\"message_prep\":0,\"model_config_wait\":36,\"autocompact\":3,\"request_announcements\":6,\"query_setup\":0,\"model_gates\":0,\"tool_schema_build\":1,\"message_normalization\":0,\"client_creation\":1,\"request_build\":1},\"turn_start_resume_kind\":\"none\",\"process_turn_index\":0,\"time_to_request_loop_lag_ms\":10,\"time_to_request_cpu_ms\":41,\"time_to_request_major_faults\":0,\"process_rss_mib_turn_start\":119,\"process_anon_mib_turn_start\":34,\"process_rss_mib_result\":126,\"process_anon_mib_result\":30,\"process_peak_rss_mib\":129,\"process_cpu_ms_turn\":95,\"process_wall_ms_turn\":8103,\"tool_pool_build_count\":3,\"tool_pool_build_lapsed_count\":0,\"tool_pool_moved_at_lapse_count\":0,\"tool_pool_limit_ms\":30000,\"process_cpu_ms_streaming\":38,\"process_wall_ms_streaming\":6976,\"main_stream_count\":1,\"main_stream_event_count\":58,\"main_stream_chunk_count\":50,\"process_turn_states\":{\"main_stream\":{\"cpu_ms\":38,\"wall_ms\":6976,\"entries\":1},\"first_event_wait\":{\"cpu_ms\":13,\"wall_ms\":1065,\"entries\":1},\"before_first_request\":{\"cpu_ms\":41,\"wall_ms\":60,\"entries\":1},\"after_last_request\":{\"cpu_ms\":3,\"wall_ms\":2,\"entries\":1}},\"input_attachments_detail\":{\"slowest_producer\":\"deferred_tools_delta\",\"slowest_producer_ms\":0,\"cpu_ms\":2,\"major_faults\":0,\"setup_ms\":0,\"prompt_producers_ms\":0,\"ambient_start_ms\":0,\"ambient_wait_ms\":0,\"render_ms\":0,\"producers\":45,\"token_counts\":0},\"tool_schema_build_detail\":{\"betas_ms\":0,\"waits_ms\":0,\"placement_ms\":0,\"render_ms\":0,\"after_ms\":0,\"other_ms\":1,\"tools\":1,\"new_schemas\":1},\"message_normalization_detail\":{\"before_ms\":0,\"normalize_ms\":0,\"images_ms\":0,\"post_process_ms\":0,\"after_ms\":0,\"other_ms\":0,\"messages\":8,\"wire_messages\":2},\"request_build_detail\":{\"records_ms\":0,\"system_ms\":0,\"headers_ms\":0,\"cache_break_record_ms\":1,\"plans_ms\":0,\"retry_setup_ms\":0,\"sent_build_ms\":0,\"record_attempt_ms\":0,\"other_ms\":0,\"sent_build_safety_context_ms\":0,\"sent_build_cache_breakpoints_ms\":0,\"sent_build_surrogate_scan_ms\":0},\"first_content_frame_ms\":1126,\"time_to_request_from_spawn_ms\":101125,\"warm_spare_claimed\":false,\"flag_fetch_kick\":\"not_asked_warm\",\"time_origin_ms\":1797595823866.3137,\"queued_turn_count\":0,\"result_index\":0,\"process_start_tuning\":0}\n",
+  "raw_stderr": "",
+  "answer_text": "{\"transfers\": [{\"out\": 572, \"in\": 109, \"out_lesson_ids\": [], \"in_lesson_ids\": []}, {\"out\": 112, \"in\": 60, \"out_lesson_ids\": [], \"in_lesson_ids\": []}], \"starting_xi\": [109, 8, 60, 115, 504, 68, 124, 399, 79, 166, 411], \"bench_order\": [250, 156, 173, 101], \"captain\": 411, \"vice_captain\": 79, \"chip\": null, \"reasoning\": \"Swap Tzolakis (away at City) for Verbruggen (home vs Ipswich), and doubtful Van Hecke (away at Liverpool) for Hill (home vs Coventry). Haaland captain at home to Hull. Bench Neto as top outfield cover.\", \"lessons\": {\"keep\": [], \"new\": []}, \"captain_lesson_ids\": []}",
+  "answer": {
+    "transfers": [
+      {
+        "out": 572,
+        "in": 109,
+        "out_lesson_ids": [],
+        "in_lesson_ids": []
+      },
+      {
+        "out": 112,
+        "in": 60,
+        "out_lesson_ids": [],
+        "in_lesson_ids": []
+      }
+    ],
+    "starting_xi": [
+      109,
+      8,
+      60,
+      115,
+      504,
+      68,
+      124,
+      399,
+      79,
+      166,
+      411
+    ],
+    "bench_order": [
+      250,
+      156,
+      173,
+      101
+    ],
+    "captain": 411,
+    "vice_captain": 79,
+    "chip": null,
+    "reasoning": "Swap Tzolakis (away at City) for Verbruggen (home vs Ipswich), and doubtful Van Hecke (away at Liverpool) for Hill (home vs Coventry). Haaland captain at home to Hull. Bench Neto as top outfield cover.",
+    "lessons": {
+      "keep": [],
+      "new": []
+    },
+    "captain_lesson_ids": []
+  },
+  "error": null,
+  "models_used": [
+    "claude-sonnet-5-5"
+  ],
+  "model_mismatch": false,
+  "input_tokens": 65999,
+  "cache_read_tokens": 0,
+  "cache_creation_tokens": 65997,
+  "output_tokens": 1052,
+  "num_turns": 2,
+  "api_equivalent_usd": 0.274512,
+  "mock": false,
+  "errors": [
+    {
+      "code": "CLUB_LIMIT",
+      "message": "4 players from the same club (ids [109, 115, 124, 504]); the maximum is 3."
+    }
+  ],
+  "stale_picks": [],
+  "notes": []
+}

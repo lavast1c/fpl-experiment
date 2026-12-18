@@ -1,0 +1,61 @@
+{
+  "team": "H-none",
+  "model": "claude-haiku-5-5",
+  "memory": "none",
+  "gw": 16,
+  "prompt_version": "v2",
+  "effort": "medium",
+  "mock": false,
+  "decided_at": "2026-12-18T12:09:15+00:00",
+  "first_week": false,
+  "outcome": "accepted",
+  "attempts": 1,
+  "max_attempts": 3,
+  "errors_by_attempt": [
+    []
+  ],
+  "stale_picks": [],
+  "decision": {
+    "transfers": [
+      {
+        "out": 101,
+        "in": 453
+      }
+    ],
+    "starting_xi": [
+      385,
+      8,
+      87,
+      115,
+      504,
+      156,
+      427,
+      453,
+      411,
+      346,
+      79
+    ],
+    "bench_order": [
+      572,
+      236,
+      400,
+      31
+    ],
+    "captain": 411,
+    "vice_captain": 453,
+    "chip": null,
+    "reasoning": "Henderson (form 1.0) is the weakest link, so I swap him for Barnes (form 7.2, 6.5m), which fits the bank. Barnes starts ahead of Doku (form 3.2) and Dewsbury-Hall (form 4.2), who go to the bench. Neto (form 6.0) starts. Haaland captained against HUL at home. Barnes is vice. Calvert-Lewin (75%) and Ajer (75%) are kept as starters, with bench cover for both. No chip this week."
+  },
+  "chip": null,
+  "transfers_made": 1,
+  "hit_points": 0,
+  "notes": [],
+  "model_mismatch": false,
+  "models_used": [
+    "claude-haiku-5-5"
+  ],
+  "input_tokens": 65015,
+  "output_tokens": 3000,
+  "duration_ms": 15037,
+  "expected_points": 51.34
+}

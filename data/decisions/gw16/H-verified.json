@@ -1,0 +1,77 @@
+{
+  "team": "H-verified",
+  "model": "claude-haiku-5-5",
+  "memory": "verified",
+  "gw": 16,
+  "prompt_version": "v2",
+  "effort": "medium",
+  "mock": false,
+  "decided_at": "2026-12-18T12:10:06+00:00",
+  "first_week": false,
+  "outcome": "accepted",
+  "attempts": 3,
+  "max_attempts": 3,
+  "errors_by_attempt": [
+    [
+      "CLUB_LIMIT"
+    ],
+    [
+      "TRANSFER_IN_ALREADY_IN_SQUAD"
+    ],
+    []
+  ],
+  "stale_picks": [],
+  "decision": {
+    "transfers": [
+      {
+        "out": 8,
+        "in": 449,
+        "out_lesson_ids": [],
+        "in_lesson_ids": []
+      }
+    ],
+    "starting_xi": [
+      384,
+      60,
+      115,
+      504,
+      449,
+      366,
+      236,
+      400,
+      453,
+      249,
+      411
+    ],
+    "bench_order": [
+      572,
+      334,
+      79,
+      45
+    ],
+    "captain": 411,
+    "vice_captain": 366,
+    "chip": null,
+    "reasoning": "Calafiori's form has dropped to 1.6. Replacing him with Hall (NEW, DEF, form 5.0, 4.7 ppg, 17.6% ownership) at £5.2m keeps the three-per-club limit legal, since Gvardiol would give Man City four players. Bank rises to £1.8m. Haaland stays captain (form 6.2, 11.5 xG, home to HUL). Wirtz is vice-captain.",
+    "lessons": {
+      "keep": [
+        "L1",
+        "L2"
+      ],
+      "new": []
+    },
+    "captain_lesson_ids": []
+  },
+  "chip": null,
+  "transfers_made": 1,
+  "hit_points": 0,
+  "notes": [],
+  "model_mismatch": false,
+  "models_used": [
+    "claude-haiku-5-5"
+  ],
+  "input_tokens": 199142,
+  "output_tokens": 4813,
+  "duration_ms": 26477,
+  "expected_points": 54.49
+}
