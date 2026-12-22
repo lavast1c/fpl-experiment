@@ -32,6 +32,15 @@
           "expected": 1.97,
           "actual": 5,
           "value": -3.03
+        },
+        {
+          "gw": 16,
+          "lesson": "L2",
+          "decision": "sold",
+          "player": 112,
+          "expected": 1.8,
+          "actual": 3,
+          "value": -1.2
         }
       ]
     },
@@ -125,14 +134,6 @@
       "uses": []
     }
   ],
-  "pending": [
-    {
-      "gw": 16,
-      "lesson": "L2",
-      "decision": "sold",
-      "player": 112,
-      "expected": 1.8
-    }
-  ],
+  "pending": [],
   "removed_notices": []
 }
