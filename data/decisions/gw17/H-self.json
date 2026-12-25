@@ -1,0 +1,69 @@
+{
+  "team": "H-self",
+  "model": "claude-haiku-5-5",
+  "memory": "self",
+  "gw": 17,
+  "prompt_version": "v2",
+  "effort": "medium",
+  "mock": false,
+  "decided_at": "2026-12-25T12:09:29+00:00",
+  "first_week": false,
+  "outcome": "accepted",
+  "attempts": 1,
+  "max_attempts": 3,
+  "errors_by_attempt": [
+    []
+  ],
+  "stale_picks": [],
+  "decision": {
+    "transfers": [
+      {
+        "out": 31,
+        "in": 534
+      }
+    ],
+    "starting_xi": [
+      572,
+      534,
+      60,
+      115,
+      449,
+      15,
+      52,
+      366,
+      453,
+      166,
+      79
+    ],
+    "bench_order": [
+      384,
+      504,
+      236,
+      138
+    ],
+    "captain": 453,
+    "vice_captain": 366,
+    "chip": null,
+    "reasoning": "Konsa (1.0 form, bench) swapped for Hume (SUN, form 6.0) using the free transfer, leaving £12.1m in the bank. Alysson (form 8.4) moves into the XI for the out-of-form Dewsbury-Hall. Barnes (form 9.4) captained, Wirtz vice. No hit taken; Calvert-Lewin upgrade over Evanilson deferred to avoid the 4-point cost.",
+    "updated_notes": [
+      "GW17: Konsa sold for Hume (SUN DEF, form 6.0, £4.1m). Bank £12.1m, 0 free transfers left after this (1 gained next GW).",
+      "Captain Barnes (form 9.4) vs MCI H; vice Wirtz.",
+      "Alysson (form 8.4) promoted to XI; Dewsbury-Hall (form 4.2) benched.",
+      "Evanilson (form 3.0) weak; Calvert-Lewin (LEE, form 7.0, £6.5m) is the upgrade target when a free transfer is available.",
+      "Donnarumma is GK bench cover; Vuskovic is 5th DEF bench.",
+      "Check Virgil (25%), Gudmundsson, Justin, Lindelof (out to 2 Jan), Hume fitness before GW18. Keep wildcard/bboost for later GWs."
+    ]
+  },
+  "chip": null,
+  "transfers_made": 1,
+  "hit_points": 0,
+  "notes": [],
+  "model_mismatch": false,
+  "models_used": [
+    "claude-haiku-5-5"
+  ],
+  "input_tokens": 65794,
+  "output_tokens": 3209,
+  "duration_ms": 13890,
+  "expected_points": 47.48
+}

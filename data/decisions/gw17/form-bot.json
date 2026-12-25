@@ -1,0 +1,57 @@
+{
+  "team": "form-bot",
+  "model": "rule-based",
+  "memory": "none",
+  "gw": 17,
+  "mock": false,
+  "decided_at": "2026-12-25T12:10:53+00:00",
+  "first_week": false,
+  "outcome": "accepted",
+  "attempts": 1,
+  "max_attempts": 1,
+  "errors_by_attempt": [
+    []
+  ],
+  "stale_picks": [],
+  "decision": {
+    "transfers": [
+      {
+        "out": 400,
+        "in": 453
+      }
+    ],
+    "starting_xi": [
+      109,
+      115,
+      60,
+      504,
+      453,
+      52,
+      411,
+      346,
+      156,
+      366,
+      279
+    ],
+    "bench_order": [
+      385,
+      68,
+      79,
+      304
+    ],
+    "captain": 453,
+    "vice_captain": 411,
+    "chip": null,
+    "reasoning": "Rule-based: ranks players by FPL form."
+  },
+  "chip": null,
+  "transfers_made": 1,
+  "hit_points": 0,
+  "notes": [],
+  "model_mismatch": false,
+  "models_used": [],
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "duration_ms": 0,
+  "expected_points": 49.15
+}

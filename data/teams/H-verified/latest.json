@@ -1,7 +1,6 @@
 {
   "team_id": "H-verified",
   "squad": {
-    "384": 55,
     "572": 47,
     "115": 53,
     "504": 51,
@@ -15,24 +14,25 @@
     "334": 52,
     "249": 57,
     "453": 64,
-    "449": 52
+    "449": 52,
+    "567": 50
   },
-  "bank": 18,
+  "bank": 21,
   "free_transfers": 1,
   "chips_used": [],
   "lineup": {
     "starting_xi": [
-      384,
+      567,
       60,
       115,
       504,
       449,
       366,
+      453,
       236,
       400,
-      453,
-      249,
-      411
+      411,
+      249
     ],
     "bench_order": [
       572,
@@ -41,7 +41,7 @@
       45
     ],
     "captain": 411,
-    "vice_captain": 366
+    "vice_captain": 453
   },
   "free_hit_backup": null,
   "has_squad": true
