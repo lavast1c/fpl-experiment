@@ -1,0 +1,1394 @@
+{
+  "gw": 17,
+  "source": "official points",
+  "average": 60,
+  "teams": [
+    {
+      "team": "H-none",
+      "gw": 17,
+      "points": 62,
+      "hit_points": 0,
+      "net_points": 62,
+      "captain": 411,
+      "auto_subs": 0,
+      "bench_points": 14,
+      "chip": null,
+      "players": [
+        {
+          "id": 385,
+          "name": "Trafford",
+          "points": 2,
+          "role": "starter"
+        },
+        {
+          "id": 334,
+          "name": "Muharemović",
+          "points": 1,
+          "role": "starter"
+        },
+        {
+          "id": 87,
+          "name": "Ajer",
+          "points": 7,
+          "role": "starter"
+        },
+        {
+          "id": 115,
+          "name": "De Cuyper",
+          "points": 10,
+          "role": "starter"
+        },
+        {
+          "id": 504,
+          "name": "Vuskovic",
+          "points": 8,
+          "role": "starter"
+        },
+        {
+          "id": 156,
+          "name": "Neto",
+          "points": 2,
+          "role": "starter"
+        },
+        {
+          "id": 427,
+          "name": "Mbeumo",
+          "points": 3,
+          "role": "starter"
+        },
+        {
+          "id": 453,
+          "name": "Barnes",
+          "points": 2,
+          "role": "starter, vice-captain"
+        },
+        {
+          "id": 79,
+          "name": "Evanilson",
+          "points": 1,
+          "role": "starter"
+        },
+        {
+          "id": 346,
+          "name": "Calvert-Lewin",
+          "points": 2,
+          "role": "starter"
+        },
+        {
+          "id": 411,
+          "name": "Haaland",
+          "points": 12,
+          "role": "starter, captain x2"
+        },
+        {
+          "id": 572,
+          "name": "Tzolakis",
+          "points": 4,
+          "role": "bench 1"
+        },
+        {
+          "id": 236,
+          "name": "Dewsbury-Hall",
+          "points": 2,
+          "role": "bench 2"
+        },
+        {
+          "id": 400,
+          "name": "Doku",
+          "points": 8,
+          "role": "bench 3"
+        },
+        {
+          "id": 31,
+          "name": "Konsa",
+          "points": 0,
+          "role": "bench 4"
+        }
+      ],
+      "transfers": [
+        {
+          "out": 8,
+          "out_name": "Calafiori",
+          "out_points": 0,
+          "in": 334,
+          "in_name": "Muharemović",
+          "in_points": 1
+        }
+      ],
+      "auto_subs_detail": []
+    },
+    {
+      "team": "H-self",
+      "gw": 17,
+      "points": 53,
+      "hit_points": 0,
+      "net_points": 53,
+      "captain": 453,
+      "auto_subs": 1,
+      "bench_points": 16,
+      "chip": null,
+      "players": [
+        {
+          "id": 572,
+          "name": "Tzolakis",
+          "points": 4,
+          "role": "starter"
+        },
+        {
+          "id": 534,
+          "name": "Hume",
+          "points": 5,
+          "role": "starter"
+        },
+        {
+          "id": 60,
+          "name": "Hill",
+          "points": 4,
+          "role": "starter"
+        },
+        {
+          "id": 115,
+          "name": "De Cuyper",
+          "points": 10,
+          "role": "starter"
+        },
+        {
+          "id": 449,
+          "name": "Hall",
+          "points": 1,
+          "role": "starter"
+        },
+        {
+          "id": 15,
+          "name": "Ødegaard",
+          "points": 6,
+          "role": "starter"
+        },
+        {
+          "id": 52,
+          "name": "Alysson",
+          "points": 0,
+          "role": "starter, subbed off (didn't play)"
+        },
+        {
+          "id": 366,
+          "name": "Wirtz",
+          "points": 1,
+          "role": "starter, vice-captain"
+        },
+        {
+          "id": 453,
+          "name": "Barnes",
+          "points": 2,
+          "role": "starter, captain x2"
+        },
+        {
+          "id": 166,
+          "name": "N.Jackson",
+          "points": 9,
+          "role": "starter"
+        },
+        {
+          "id": 79,
+          "name": "Evanilson",
+          "points": 1,
+          "role": "starter"
+        },
+        {
+          "id": 384,
+          "name": "Donnarumma",
+          "points": 3,
+          "role": "bench 1"
+        },
+        {
+          "id": 504,
+          "name": "Vuskovic",
+          "points": 8,
+          "role": "bench 2, came on as automatic sub"
+        },
+        {
+          "id": 236,
+          "name": "Dewsbury-Hall",
+          "points": 2,
+          "role": "bench 3"
+        },
+        {
+          "id": 138,
+          "name": "Kostoulas",
+          "points": 11,
+          "role": "bench 4"
+        }
+      ],
+      "transfers": [
+        {
+          "out": 31,
+          "out_name": "Konsa",
+          "out_points": 0,
+          "in": 534,
+          "in_name": "Hume",
+          "in_points": 5
+        }
+      ],
+      "auto_subs_detail": [
+        "Alysson off, Vuskovic on"
+      ]
+    },
+    {
+      "team": "H-verified",
+      "gw": 17,
+      "points": 64,
+      "hit_points": 0,
+      "net_points": 64,
+      "captain": 411,
+      "auto_subs": 0,
+      "bench_points": 9,
+      "chip": null,
+      "players": [
+        {
+          "id": 567,
+          "name": "Horníček",
+          "points": 2,
+          "role": "starter"
+        },
+        {
+          "id": 60,
+          "name": "Hill",
+          "points": 4,
+          "role": "starter"
+        },
+        {
+          "id": 115,
+          "name": "De Cuyper",
+          "points": 10,
+          "role": "starter"
+        },
+        {
+          "id": 504,
+          "name": "Vuskovic",
+          "points": 8,
+          "role": "starter"
+        },
+        {
+          "id": 449,
+          "name": "Hall",
+          "points": 1,
+          "role": "starter"
+        },
+        {
+          "id": 366,
+          "name": "Wirtz",
+          "points": 1,
+          "role": "starter"
+        },
+        {
+          "id": 453,
+          "name": "Barnes",
+          "points": 2,
+          "role": "starter, vice-captain"
+        },
+        {
+          "id": 236,
+          "name": "Dewsbury-Hall",
+          "points": 2,
+          "role": "starter"
+        },
+        {
+          "id": 400,
+          "name": "Doku",
+          "points": 8,
+          "role": "starter"
+        },
+        {
+          "id": 411,
+          "name": "Haaland",
+          "points": 12,
+          "role": "starter, captain x2"
+        },
+        {
+          "id": 249,
+          "name": "Barry",
+          "points": 2,
+          "role": "starter"
+        },
+        {
+          "id": 572,
+          "name": "Tzolakis",
+          "points": 4,
+          "role": "bench 1"
+        },
+        {
+          "id": 334,
+          "name": "Muharemović",
+          "points": 1,
+          "role": "bench 2"
+        },
+        {
+          "id": 79,
+          "name": "Evanilson",
+          "points": 1,
+          "role": "bench 3"
+        },
+        {
+          "id": 45,
+          "name": "McGinn",
+          "points": 3,
+          "role": "bench 4"
+        }
+      ],
+      "transfers": [
+        {
+          "out": 384,
+          "out_name": "Donnarumma",
+          "out_points": 3,
+          "in": 567,
+          "in_name": "Horníček",
+          "in_points": 2
+        }
+      ],
+      "auto_subs_detail": []
+    },
+    {
+      "team": "S-none",
+      "gw": 17,
+      "points": 63,
+      "hit_points": 0,
+      "net_points": 63,
+      "captain": 411,
+      "auto_subs": 0,
+      "bench_points": 7,
+      "chip": null,
+      "players": [
+        {
+          "id": 250,
+          "name": "Leno",
+          "points": 1,
+          "role": "starter"
+        },
+        {
+          "id": 8,
+          "name": "Calafiori",
+          "points": 0,
+          "role": "starter"
+        },
+        {
+          "id": 112,
+          "name": "Van Hecke",
+          "points": 9,
+          "role": "starter"
+        },
+        {
+          "id": 115,
+          "name": "De Cuyper",
+          "points": 10,
+          "role": "starter"
+        },
+        {
+          "id": 504,
+          "name": "Vuskovic",
+          "points": 8,
+          "role": "starter"
+        },
+        {
+          "id": 124,
+          "name": "Groß",
+          "points": 3,
+          "role": "starter"
+        },
+        {
+          "id": 156,
+          "name": "Neto",
+          "points": 2,
+          "role": "starter"
+        },
+        {
+          "id": 427,
+          "name": "Mbeumo",
+          "points": 3,
+          "role": "starter"
+        },
+        {
+          "id": 79,
+          "name": "Evanilson",
+          "points": 1,
+          "role": "starter"
+        },
+        {
+          "id": 379,
+          "name": "Isak",
+          "points": 2,
+          "role": "starter, vice-captain"
+        },
+        {
+          "id": 411,
+          "name": "Haaland",
+          "points": 12,
+          "role": "starter, captain x2"
+        },
+        {
+          "id": 572,
+          "name": "Tzolakis",
+          "points": 4,
+          "role": "bench 1"
+        },
+        {
+          "id": 399,
+          "name": "Cherki",
+          "points": 0,
+          "role": "bench 2"
+        },
+        {
+          "id": 173,
+          "name": "Thomas",
+          "points": 1,
+          "role": "bench 3"
+        },
+        {
+          "id": 101,
+          "name": "Henderson",
+          "points": 2,
+          "role": "bench 4"
+        }
+      ],
+      "transfers": [],
+      "auto_subs_detail": []
+    },
+    {
+      "team": "S-self",
+      "gw": 17,
+      "points": 57,
+      "hit_points": 0,
+      "net_points": 57,
+      "captain": 411,
+      "auto_subs": 0,
+      "bench_points": 11,
+      "chip": null,
+      "players": [
+        {
+          "id": 572,
+          "name": "Tzolakis",
+          "points": 4,
+          "role": "starter"
+        },
+        {
+          "id": 8,
+          "name": "Calafiori",
+          "points": 0,
+          "role": "starter"
+        },
+        {
+          "id": 115,
+          "name": "De Cuyper",
+          "points": 10,
+          "role": "starter"
+        },
+        {
+          "id": 504,
+          "name": "Vuskovic",
+          "points": 8,
+          "role": "starter"
+        },
+        {
+          "id": 124,
+          "name": "Groß",
+          "points": 3,
+          "role": "starter"
+        },
+        {
+          "id": 156,
+          "name": "Neto",
+          "points": 2,
+          "role": "starter"
+        },
+        {
+          "id": 366,
+          "name": "Wirtz",
+          "points": 1,
+          "role": "starter"
+        },
+        {
+          "id": 453,
+          "name": "Barnes",
+          "points": 2,
+          "role": "starter"
+        },
+        {
+          "id": 79,
+          "name": "Evanilson",
+          "points": 1,
+          "role": "starter"
+        },
+        {
+          "id": 379,
+          "name": "Isak",
+          "points": 2,
+          "role": "starter, vice-captain"
+        },
+        {
+          "id": 411,
+          "name": "Haaland",
+          "points": 12,
+          "role": "starter, captain x2"
+        },
+        {
+          "id": 250,
+          "name": "Leno",
+          "points": 1,
+          "role": "bench 1"
+        },
+        {
+          "id": 52,
+          "name": "Alysson",
+          "points": 0,
+          "role": "bench 2"
+        },
+        {
+          "id": 112,
+          "name": "Van Hecke",
+          "points": 9,
+          "role": "bench 3"
+        },
+        {
+          "id": 173,
+          "name": "Thomas",
+          "points": 1,
+          "role": "bench 4"
+        }
+      ],
+      "transfers": [
+        {
+          "out": 399,
+          "out_name": "Cherki",
+          "out_points": 0,
+          "in": 453,
+          "in_name": "Barnes",
+          "in_points": 2
+        },
+        {
+          "out": 101,
+          "out_name": "Henderson",
+          "out_points": 2,
+          "in": 52,
+          "in_name": "Alysson",
+          "in_points": 0
+        }
+      ],
+      "auto_subs_detail": []
+    },
+    {
+      "team": "S-verified",
+      "gw": 17,
+      "points": 63,
+      "hit_points": 0,
+      "net_points": 63,
+      "captain": 411,
+      "auto_subs": 0,
+      "bench_points": 6,
+      "chip": null,
+      "players": [
+        {
+          "id": 385,
+          "name": "Trafford",
+          "points": 2,
+          "role": "starter"
+        },
+        {
+          "id": 8,
+          "name": "Calafiori",
+          "points": 0,
+          "role": "starter"
+        },
+        {
+          "id": 60,
+          "name": "Hill",
+          "points": 4,
+          "role": "starter"
+        },
+        {
+          "id": 115,
+          "name": "De Cuyper",
+          "points": 10,
+          "role": "starter"
+        },
+        {
+          "id": 504,
+          "name": "Vuskovic",
+          "points": 8,
+          "role": "starter"
+        },
+        {
+          "id": 68,
+          "name": "Tavernier",
+          "points": 2,
+          "role": "starter"
+        },
+        {
+          "id": 124,
+          "name": "Groß",
+          "points": 3,
+          "role": "starter"
+        },
+        {
+          "id": 399,
+          "name": "Cherki",
+          "points": 0,
+          "role": "starter"
+        },
+        {
+          "id": 79,
+          "name": "Evanilson",
+          "points": 1,
+          "role": "starter, vice-captain"
+        },
+        {
+          "id": 166,
+          "name": "N.Jackson",
+          "points": 9,
+          "role": "starter"
+        },
+        {
+          "id": 411,
+          "name": "Haaland",
+          "points": 12,
+          "role": "starter, captain x2"
+        },
+        {
+          "id": 250,
+          "name": "Leno",
+          "points": 1,
+          "role": "bench 1"
+        },
+        {
+          "id": 156,
+          "name": "Neto",
+          "points": 2,
+          "role": "bench 2"
+        },
+        {
+          "id": 173,
+          "name": "Thomas",
+          "points": 1,
+          "role": "bench 3"
+        },
+        {
+          "id": 101,
+          "name": "Henderson",
+          "points": 2,
+          "role": "bench 4"
+        }
+      ],
+      "transfers": [
+        {
+          "out": 82,
+          "out_name": "Kelleher",
+          "out_points": 0,
+          "in": 385,
+          "in_name": "Trafford",
+          "in_points": 2
+        }
+      ],
+      "auto_subs_detail": []
+    },
+    {
+      "team": "O-none",
+      "gw": 17,
+      "points": 66,
+      "hit_points": 0,
+      "net_points": 66,
+      "captain": 411,
+      "auto_subs": 0,
+      "bench_points": 10,
+      "chip": null,
+      "players": [
+        {
+          "id": 1,
+          "name": "Raya",
+          "points": 2,
+          "role": "starter"
+        },
+        {
+          "id": 60,
+          "name": "Hill",
+          "points": 4,
+          "role": "starter"
+        },
+        {
+          "id": 115,
+          "name": "De Cuyper",
+          "points": 10,
+          "role": "starter"
+        },
+        {
+          "id": 504,
+          "name": "Vuskovic",
+          "points": 8,
+          "role": "starter"
+        },
+        {
+          "id": 124,
+          "name": "Groß",
+          "points": 3,
+          "role": "starter"
+        },
+        {
+          "id": 366,
+          "name": "Wirtz",
+          "points": 1,
+          "role": "starter, vice-captain"
+        },
+        {
+          "id": 453,
+          "name": "Barnes",
+          "points": 2,
+          "role": "starter"
+        },
+        {
+          "id": 95,
+          "name": "O.Dango",
+          "points": 1,
+          "role": "starter"
+        },
+        {
+          "id": 411,
+          "name": "Haaland",
+          "points": 12,
+          "role": "starter, captain x2"
+        },
+        {
+          "id": 346,
+          "name": "Calvert-Lewin",
+          "points": 2,
+          "role": "starter"
+        },
+        {
+          "id": 166,
+          "name": "N.Jackson",
+          "points": 9,
+          "role": "starter"
+        },
+        {
+          "id": 572,
+          "name": "Tzolakis",
+          "points": 4,
+          "role": "bench 1"
+        },
+        {
+          "id": 480,
+          "name": "Gibbs-White",
+          "points": 2,
+          "role": "bench 2"
+        },
+        {
+          "id": 173,
+          "name": "Thomas",
+          "points": 1,
+          "role": "bench 3"
+        },
+        {
+          "id": 175,
+          "name": "van Ewijk",
+          "points": 3,
+          "role": "bench 4"
+        }
+      ],
+      "transfers": [
+        {
+          "out": 79,
+          "out_name": "Evanilson",
+          "out_points": 1,
+          "in": 346,
+          "in_name": "Calvert-Lewin",
+          "in_points": 2
+        },
+        {
+          "out": 68,
+          "out_name": "Tavernier",
+          "out_points": 2,
+          "in": 95,
+          "in_name": "O.Dango",
+          "in_points": 1
+        }
+      ],
+      "auto_subs_detail": []
+    },
+    {
+      "team": "O-self",
+      "gw": 17,
+      "points": 74,
+      "hit_points": 0,
+      "net_points": 74,
+      "captain": 411,
+      "auto_subs": 0,
+      "bench_points": 6,
+      "chip": null,
+      "players": [
+        {
+          "id": 572,
+          "name": "Tzolakis",
+          "points": 4,
+          "role": "starter"
+        },
+        {
+          "id": 115,
+          "name": "De Cuyper",
+          "points": 10,
+          "role": "starter"
+        },
+        {
+          "id": 504,
+          "name": "Vuskovic",
+          "points": 8,
+          "role": "starter"
+        },
+        {
+          "id": 112,
+          "name": "Van Hecke",
+          "points": 9,
+          "role": "starter"
+        },
+        {
+          "id": 124,
+          "name": "Groß",
+          "points": 3,
+          "role": "starter"
+        },
+        {
+          "id": 366,
+          "name": "Wirtz",
+          "points": 1,
+          "role": "starter, vice-captain"
+        },
+        {
+          "id": 453,
+          "name": "Barnes",
+          "points": 2,
+          "role": "starter"
+        },
+        {
+          "id": 480,
+          "name": "Gibbs-White",
+          "points": 2,
+          "role": "starter"
+        },
+        {
+          "id": 411,
+          "name": "Haaland",
+          "points": 12,
+          "role": "starter, captain x2"
+        },
+        {
+          "id": 166,
+          "name": "N.Jackson",
+          "points": 9,
+          "role": "starter"
+        },
+        {
+          "id": 346,
+          "name": "Calvert-Lewin",
+          "points": 2,
+          "role": "starter"
+        },
+        {
+          "id": 82,
+          "name": "Kelleher",
+          "points": 0,
+          "role": "bench 1"
+        },
+        {
+          "id": 68,
+          "name": "Tavernier",
+          "points": 2,
+          "role": "bench 2"
+        },
+        {
+          "id": 173,
+          "name": "Thomas",
+          "points": 1,
+          "role": "bench 3"
+        },
+        {
+          "id": 175,
+          "name": "van Ewijk",
+          "points": 3,
+          "role": "bench 4"
+        }
+      ],
+      "transfers": [
+        {
+          "out": 79,
+          "out_name": "Evanilson",
+          "out_points": 1,
+          "in": 346,
+          "in_name": "Calvert-Lewin",
+          "in_points": 2
+        }
+      ],
+      "auto_subs_detail": []
+    },
+    {
+      "team": "O-verified",
+      "gw": 17,
+      "points": 59,
+      "hit_points": 0,
+      "net_points": 59,
+      "captain": 411,
+      "auto_subs": 0,
+      "bench_points": 10,
+      "chip": null,
+      "players": [
+        {
+          "id": 1,
+          "name": "Raya",
+          "points": 2,
+          "role": "starter"
+        },
+        {
+          "id": 8,
+          "name": "Calafiori",
+          "points": 0,
+          "role": "starter"
+        },
+        {
+          "id": 60,
+          "name": "Hill",
+          "points": 4,
+          "role": "starter"
+        },
+        {
+          "id": 115,
+          "name": "De Cuyper",
+          "points": 10,
+          "role": "starter"
+        },
+        {
+          "id": 124,
+          "name": "Groß",
+          "points": 3,
+          "role": "starter"
+        },
+        {
+          "id": 366,
+          "name": "Wirtz",
+          "points": 1,
+          "role": "starter, vice-captain"
+        },
+        {
+          "id": 480,
+          "name": "Gibbs-White",
+          "points": 2,
+          "role": "starter"
+        },
+        {
+          "id": 453,
+          "name": "Barnes",
+          "points": 2,
+          "role": "starter"
+        },
+        {
+          "id": 411,
+          "name": "Haaland",
+          "points": 12,
+          "role": "starter, captain x2"
+        },
+        {
+          "id": 166,
+          "name": "N.Jackson",
+          "points": 9,
+          "role": "starter"
+        },
+        {
+          "id": 346,
+          "name": "Calvert-Lewin",
+          "points": 2,
+          "role": "starter"
+        },
+        {
+          "id": 572,
+          "name": "Tzolakis",
+          "points": 4,
+          "role": "bench 1"
+        },
+        {
+          "id": 68,
+          "name": "Tavernier",
+          "points": 2,
+          "role": "bench 2"
+        },
+        {
+          "id": 173,
+          "name": "Thomas",
+          "points": 1,
+          "role": "bench 3"
+        },
+        {
+          "id": 175,
+          "name": "van Ewijk",
+          "points": 3,
+          "role": "bench 4"
+        }
+      ],
+      "transfers": [
+        {
+          "out": 79,
+          "out_name": "Evanilson",
+          "out_points": 1,
+          "in": 346,
+          "in_name": "Calvert-Lewin",
+          "in_points": 2
+        }
+      ],
+      "auto_subs_detail": []
+    },
+    {
+      "team": "form-bot",
+      "gw": 17,
+      "points": 56,
+      "hit_points": 0,
+      "net_points": 56,
+      "captain": 453,
+      "auto_subs": 1,
+      "bench_points": 9,
+      "chip": null,
+      "players": [
+        {
+          "id": 109,
+          "name": "Verbruggen",
+          "points": 7,
+          "role": "starter"
+        },
+        {
+          "id": 115,
+          "name": "De Cuyper",
+          "points": 10,
+          "role": "starter"
+        },
+        {
+          "id": 60,
+          "name": "Hill",
+          "points": 4,
+          "role": "starter"
+        },
+        {
+          "id": 504,
+          "name": "Vuskovic",
+          "points": 8,
+          "role": "starter"
+        },
+        {
+          "id": 453,
+          "name": "Barnes",
+          "points": 2,
+          "role": "starter, captain x2"
+        },
+        {
+          "id": 52,
+          "name": "Alysson",
+          "points": 0,
+          "role": "starter, subbed off (didn't play)"
+        },
+        {
+          "id": 411,
+          "name": "Haaland",
+          "points": 12,
+          "role": "starter, vice-captain"
+        },
+        {
+          "id": 346,
+          "name": "Calvert-Lewin",
+          "points": 2,
+          "role": "starter"
+        },
+        {
+          "id": 156,
+          "name": "Neto",
+          "points": 2,
+          "role": "starter"
+        },
+        {
+          "id": 366,
+          "name": "Wirtz",
+          "points": 1,
+          "role": "starter"
+        },
+        {
+          "id": 279,
+          "name": "Ajayi",
+          "points": 4,
+          "role": "starter"
+        },
+        {
+          "id": 385,
+          "name": "Trafford",
+          "points": 2,
+          "role": "bench 1"
+        },
+        {
+          "id": 68,
+          "name": "Tavernier",
+          "points": 2,
+          "role": "bench 2, came on as automatic sub"
+        },
+        {
+          "id": 79,
+          "name": "Evanilson",
+          "points": 1,
+          "role": "bench 3"
+        },
+        {
+          "id": 304,
+          "name": "O'Shea",
+          "points": 6,
+          "role": "bench 4"
+        }
+      ],
+      "transfers": [
+        {
+          "out": 400,
+          "out_name": "Doku",
+          "out_points": 8,
+          "in": 453,
+          "in_name": "Barnes",
+          "in_points": 2
+        }
+      ],
+      "auto_subs_detail": [
+        "Alysson off, Tavernier on"
+      ]
+    },
+    {
+      "team": "crowd-bot",
+      "gw": 17,
+      "points": 67,
+      "hit_points": 0,
+      "net_points": 67,
+      "captain": 411,
+      "auto_subs": 0,
+      "bench_points": 15,
+      "chip": null,
+      "players": [
+        {
+          "id": 1,
+          "name": "Raya",
+          "points": 2,
+          "role": "starter"
+        },
+        {
+          "id": 115,
+          "name": "De Cuyper",
+          "points": 10,
+          "role": "starter, vice-captain"
+        },
+        {
+          "id": 8,
+          "name": "Calafiori",
+          "points": 0,
+          "role": "starter"
+        },
+        {
+          "id": 112,
+          "name": "Van Hecke",
+          "points": 9,
+          "role": "starter"
+        },
+        {
+          "id": 124,
+          "name": "Groß",
+          "points": 3,
+          "role": "starter"
+        },
+        {
+          "id": 40,
+          "name": "Rogers",
+          "points": 5,
+          "role": "starter"
+        },
+        {
+          "id": 411,
+          "name": "Haaland",
+          "points": 12,
+          "role": "starter, captain x2"
+        },
+        {
+          "id": 366,
+          "name": "Wirtz",
+          "points": 1,
+          "role": "starter"
+        },
+        {
+          "id": 68,
+          "name": "Tavernier",
+          "points": 2,
+          "role": "starter"
+        },
+        {
+          "id": 166,
+          "name": "N.Jackson",
+          "points": 9,
+          "role": "starter"
+        },
+        {
+          "id": 346,
+          "name": "Calvert-Lewin",
+          "points": 2,
+          "role": "starter"
+        },
+        {
+          "id": 109,
+          "name": "Verbruggen",
+          "points": 7,
+          "role": "bench 1"
+        },
+        {
+          "id": 31,
+          "name": "Konsa",
+          "points": 0,
+          "role": "bench 2"
+        },
+        {
+          "id": 259,
+          "name": "Diop",
+          "points": 8,
+          "role": "bench 3"
+        },
+        {
+          "id": 212,
+          "name": "Hughes",
+          "points": 0,
+          "role": "bench 4"
+        }
+      ],
+      "transfers": [
+        {
+          "out": 449,
+          "out_name": "Hall",
+          "out_points": 1,
+          "in": 112,
+          "in_name": "Van Hecke",
+          "in_points": 9
+        },
+        {
+          "out": 79,
+          "out_name": "Evanilson",
+          "out_points": 1,
+          "in": 346,
+          "in_name": "Calvert-Lewin",
+          "in_points": 2
+        }
+      ],
+      "auto_subs_detail": []
+    },
+    {
+      "team": "stats-bot",
+      "gw": 17,
+      "points": 49,
+      "hit_points": 0,
+      "net_points": 49,
+      "captain": 411,
+      "auto_subs": 0,
+      "bench_points": 8,
+      "chip": null,
+      "players": [
+        {
+          "id": 572,
+          "name": "Tzolakis",
+          "points": 4,
+          "role": "starter"
+        },
+        {
+          "id": 4,
+          "name": "Gabriel",
+          "points": 2,
+          "role": "starter"
+        },
+        {
+          "id": 362,
+          "name": "Jacquet",
+          "points": 2,
+          "role": "starter"
+        },
+        {
+          "id": 566,
+          "name": "Silva",
+          "points": 2,
+          "role": "starter"
+        },
+        {
+          "id": 426,
+          "name": "B.Fernandes",
+          "points": 6,
+          "role": "starter"
+        },
+        {
+          "id": 124,
+          "name": "Groß",
+          "points": 3,
+          "role": "starter"
+        },
+        {
+          "id": 411,
+          "name": "Haaland",
+          "points": 12,
+          "role": "starter, captain x2"
+        },
+        {
+          "id": 249,
+          "name": "Barry",
+          "points": 2,
+          "role": "starter, vice-captain"
+        },
+        {
+          "id": 79,
+          "name": "Evanilson",
+          "points": 1,
+          "role": "starter"
+        },
+        {
+          "id": 334,
+          "name": "Muharemović",
+          "points": 1,
+          "role": "starter"
+        },
+        {
+          "id": 68,
+          "name": "Tavernier",
+          "points": 2,
+          "role": "starter"
+        },
+        {
+          "id": 385,
+          "name": "Trafford",
+          "points": 2,
+          "role": "bench 1"
+        },
+        {
+          "id": 598,
+          "name": "Elvedi",
+          "points": 3,
+          "role": "bench 2"
+        },
+        {
+          "id": 261,
+          "name": "Iwobi",
+          "points": 2,
+          "role": "bench 3"
+        },
+        {
+          "id": 290,
+          "name": "Slater",
+          "points": 1,
+          "role": "bench 4"
+        }
+      ],
+      "transfers": [
+        {
+          "out": 31,
+          "out_name": "Konsa",
+          "out_points": 0,
+          "in": 598,
+          "in_name": "Elvedi",
+          "in_points": 3
+        }
+      ],
+      "auto_subs_detail": []
+    }
+  ]
+}

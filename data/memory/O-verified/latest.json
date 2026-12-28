@@ -76,6 +76,15 @@
           "expected": 4.81,
           "actual": 2,
           "value": -2.81
+        },
+        {
+          "gw": 17,
+          "lesson": "L3",
+          "decision": "bought",
+          "player": 346,
+          "expected": 4.91,
+          "actual": 2,
+          "value": -2.91
         }
       ]
     },
@@ -102,6 +111,15 @@
           "expected": 3.58,
           "actual": 2,
           "value": 1.58
+        },
+        {
+          "gw": 17,
+          "lesson": "L4",
+          "decision": "sold",
+          "player": 79,
+          "expected": 3.93,
+          "actual": 1,
+          "value": 2.93
         }
       ]
     },
@@ -134,21 +152,6 @@
       "uses": []
     }
   ],
-  "pending": [
-    {
-      "gw": 17,
-      "lesson": "L4",
-      "decision": "sold",
-      "player": 79,
-      "expected": 3.93
-    },
-    {
-      "gw": 17,
-      "lesson": "L3",
-      "decision": "bought",
-      "player": 346,
-      "expected": 4.91
-    }
-  ],
+  "pending": [],
   "removed_notices": []
 }

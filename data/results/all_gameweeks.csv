@@ -107,3 +107,15 @@ O-verified,ai,claude-opus-5-5,verified,16,74,0,74,8,68,6,58.62,15.38,490,467.86,
 form-bot,bot,rule-based,none,16,81,0,81,6,68,13,52.64,28.36,488,436.15,5,accepted,1,0,,0,1,False,,0,22,0,0,False,,,,,,,,,
 crowd-bot,bot,rule-based,none,16,73,0,73,9,68,5,55.23,17.77,448,432.23,11,accepted,1,0,,0,0,False,,1,10,0,0,False,,,,,,,,,
 stats-bot,bot,rule-based,none,16,84,0,84,4,68,16,59.08,24.92,532,482.64,1,accepted,1,0,,0,1,False,,0,6,0,0,False,,,,,,,,,
+H-none,ai,claude-haiku-5-5,none,17,62,0,62,7,60,2,51.55,10.45,520,476.81,8,accepted,1,0,,0,1,False,,0,14,65065,1975,False,,,,,,,,,
+H-self,ai,claude-haiku-5-5,self,17,53,0,53,11,60,-7,47.48,5.52,498,460.57,12,accepted,1,0,,0,1,True,,1,16,65794,3209,False,6,89,6,6,,,,,
+H-verified,ai,claude-haiku-5-5,verified,17,64,0,64,4,60,4,51.87,12.13,531,481.11,7,accepted,1,0,,0,1,False,,0,9,66148,2333,False,2,32,,,2,0,0,0,0
+S-none,ai,claude-sonnet-5-5,none,17,63,0,63,5,60,3,48.85,14.15,512,475.63,11,accepted,1,0,,0,0,False,,0,7,65033,571,False,,,,,,,,,
+S-self,ai,claude-sonnet-5-5,self,17,57,0,57,9,60,-3,51.72,5.28,515,488.69,9,accepted,1,0,,0,2,False,,0,11,65624,1306,False,3,27,3,3,,,,,
+S-verified,ai,claude-sonnet-5-5,verified,17,63,0,63,5,60,3,47.95,15.05,544,486.54,5,accepted,1,0,,0,1,False,,0,6,66098,1025,False,0,0,,,0,0,0,0,0
+O-none,ai,claude-opus-5-5,none,17,66,0,66,3,60,6,54.01,11.99,594,522.24,1,accepted,1,0,,0,2,False,,0,10,65031,1243,False,,,,,,,,,
+O-self,ai,claude-opus-5-5,self,17,74,0,74,1,60,14,53.96,20.04,590,521.26,2,accepted,1,0,,0,1,False,,0,6,65911,1646,False,7,121,7,7,,,,,
+O-verified,ai,claude-opus-5-5,verified,17,59,0,59,8,60,-1,53.37,5.63,549,521.23,4,accepted,1,0,,0,1,False,,0,10,66564,1171,False,8,180,,,8,0,0,0,0
+form-bot,bot,rule-based,none,17,56,0,56,10,60,-4,49.15,6.85,544,485.3,5,accepted,1,0,,0,1,True,,1,9,0,0,False,,,,,,,,,
+crowd-bot,bot,rule-based,none,17,67,0,67,2,60,7,50.78,16.22,515,483.01,9,accepted,1,0,,0,2,False,,0,15,0,0,False,,,,,,,,,
+stats-bot,bot,rule-based,none,17,49,0,49,12,60,-11,54.49,-5.49,581,537.13,3,accepted,1,0,,0,1,False,,0,8,0,0,False,,,,,,,,,
