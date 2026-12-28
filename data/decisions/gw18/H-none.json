@@ -1,0 +1,61 @@
+{
+  "team": "H-none",
+  "model": "claude-haiku-5-5",
+  "memory": "none",
+  "gw": 18,
+  "prompt_version": "v2",
+  "effort": "medium",
+  "mock": false,
+  "decided_at": "2026-12-28T18:09:11+00:00",
+  "first_week": false,
+  "outcome": "accepted",
+  "attempts": 1,
+  "max_attempts": 3,
+  "errors_by_attempt": [
+    []
+  ],
+  "stale_picks": [],
+  "decision": {
+    "transfers": [
+      {
+        "out": 31,
+        "in": 449
+      }
+    ],
+    "starting_xi": [
+      385,
+      449,
+      115,
+      504,
+      334,
+      156,
+      400,
+      427,
+      453,
+      411,
+      346
+    ],
+    "bench_order": [
+      572,
+      87,
+      236,
+      79
+    ],
+    "captain": 411,
+    "vice_captain": 453,
+    "chip": null,
+    "reasoning": "Konsa (form 0.8, benched) is swapped for Hall (NEW, form 5.3, 4.6 ppg), funded by his £4.5m sale and the £0.9m bank, leaving £0.2m. Doku (form 4.2) starts over Evanilson (form 2.7), giving a 4-4-2. Haaland (form 9.0) captains and Barnes (form 8.2) is vice. No chip, saving bboost and 3xc for later."
+  },
+  "chip": null,
+  "transfers_made": 1,
+  "hit_points": 0,
+  "notes": [],
+  "model_mismatch": false,
+  "models_used": [
+    "claude-haiku-5-5"
+  ],
+  "input_tokens": 65463,
+  "output_tokens": 2676,
+  "duration_ms": 11815,
+  "expected_points": 44.17
+}

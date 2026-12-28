@@ -1,0 +1,80 @@
+{
+  "team": "O-self",
+  "model": "claude-opus-5-5",
+  "memory": "self",
+  "gw": 18,
+  "prompt_version": "v2",
+  "effort": "medium",
+  "mock": false,
+  "decided_at": "2026-12-28T18:10:38+00:00",
+  "first_week": false,
+  "outcome": "accepted",
+  "attempts": 1,
+  "max_attempts": 3,
+  "errors_by_attempt": [
+    []
+  ],
+  "stale_picks": [],
+  "decision": {
+    "transfers": [
+      {
+        "out": 112,
+        "in": 330
+      },
+      {
+        "out": 173,
+        "in": 87
+      },
+      {
+        "out": 175,
+        "in": 60
+      },
+      {
+        "out": 68,
+        "in": 95
+      }
+    ],
+    "starting_xi": [
+      82,
+      115,
+      504,
+      330,
+      124,
+      366,
+      453,
+      95,
+      411,
+      166,
+      346
+    ],
+    "bench_order": [
+      572,
+      60,
+      480,
+      87
+    ],
+    "captain": 411,
+    "vice_captain": 453,
+    "chip": "wildcard",
+    "reasoning": "The wildcard expires after GW19, so I'm using it now. Out go Van Hecke (TOT have hard fixtures), the two weak COV defenders and Tavernier. In come Bogle, Ajer, Hill and Dango, who all have good fixtures in GW18 and GW19. That gives me a strong bench for a bench boost in GW19. Haaland is captain.",
+    "updated_notes": [
+      "GW18: wildcard played. Sold Van Hecke, Thomas, van Ewijk and Tavernier. Bought Bogle (LEE), Ajer (BRE), Hill (BOU) and Dango (BRE). Bank about £0.1m.",
+      "Plan: bench boost in GW19, because all 15 players have decent fixtures (BRE CRY H, LEE EVE H, BHA MUN H, LIV COV H, NFO FUL H). Free hit and bench boost expire after GW19.",
+      "3 BHA players (De Cuyper, Vuskovic, Groß). 2 BRE (Kelleher, Ajer, Dango = 3 BRE). 2 LEE (Bogle, DCL).",
+      "In GW19 start Kelleher (CRY H) over Tzolakis (SUN A).",
+      "GW20 fixtures: BRE play ARS away, LEE play MCI at home. Use the chips again from GW20 (all reset)."
+    ]
+  },
+  "chip": "wildcard",
+  "transfers_made": 4,
+  "hit_points": 0,
+  "notes": [],
+  "model_mismatch": false,
+  "models_used": [
+    "claude-opus-5-5"
+  ],
+  "input_tokens": 66289,
+  "output_tokens": 2766,
+  "duration_ms": 28456,
+  "expected_points": 43.0
+}

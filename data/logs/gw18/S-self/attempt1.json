@@ -1,0 +1,78 @@
+{
+  "attempt": 1,
+  "retry_text": "",
+  "model_requested": "claude-sonnet-5-5",
+  "command": [
+    "/opt/node22/bin/claude",
+    "-p",
+    "--model",
+    "claude-sonnet-5-5",
+    "--effort",
+    "medium",
+    "--output-format",
+    "json",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--safe-mode",
+    "--no-session-persistence",
+    "--disable-slash-commands",
+    "--permission-mode",
+    "dontAsk",
+    "--system-prompt",
+    "<358 characters>",
+    "--json-schema",
+    "<812 characters>"
+  ],
+  "duration_ms": 8406,
+  "raw_stdout": "{\"duration_api_ms\":7707,\"stop_reason\":\"tool_use\",\"session_id\":\"a627ac5f-450f-4c99-b790-30a8e810e6f7\",\"total_cost_usd\":0.27355,\"usage\":{\"input_tokens\":2,\"cache_creation_input_tokens\":66039,\"cache_read_input_tokens\":0,\"output_tokens\":939,\"output_tokens_details\":{\"thinking_tokens\":487},\"server_tool_use\":{\"web_search_requests\":0,\"web_fetch_requests\":0},\"service_tier\":\"standard\",\"cache_creation\":{\"ephemeral_1h_input_tokens\":66039,\"ephemeral_5m_input_tokens\":0},\"inference_geo\":\"global\",\"iterations\":[{\"input_tokens\":2,\"output_tokens\":939,\"cache_read_input_tokens\":0,\"cache_creation_input_tokens\":66039,\"cache_creation\":{\"ephemeral_5m_input_tokens\":0,\"ephemeral_1h_input_tokens\":66039},\"type\":\"message\"}],\"speed\":\"standard\",\"fallback_credit\":null},\"modelUsage\":{\"claude-sonnet-5-5\":{\"inputTokens\":2,\"outputTokens\":939,\"cacheReadInputTokens\":0,\"cacheCreationInputTokens\":66039,\"webSearchRequests\":0,\"costUSD\":0.27355,\"contextWindow\":1000000,\"maxOutputTokens\":128000,\"thinkingTokens\":487,\"cacheCreationEphemeral5mInputTokens\":0,\"cacheCreationEphemeral1hInputTokens\":66039,\"canonicalModel\":\"claude-sonnet-5-5\",\"provider\":\"firstParty\",\"costBasis\":\"list\"}},\"permission_denials\":[],\"terminal_reason\":\"completed\",\"fast_mode_state\":\"off\",\"fast_mode_disabled_reason\":\"sdk_opt_in_required\",\"subagent_stats\":{\"spawned\":0,\"requested\":{\"background\":0,\"foreground\":0,\"unset\":0},\"started_in_background\":0,\"max_depth\":0,\"spawned_by_subagents\":0,\"completed\":0,\"failed\":0,\"killed\":{\"parent\":0,\"user\":0,\"system\":0},\"refused\":{\"depth_limit\":0,\"concurrency_limit\":0,\"budget\":0},\"by_type\":{}},\"safety_stops\":0,\"is_error\":false,\"num_turns\":2,\"subtype\":\"success\",\"api_error_status\":null,\"result\":\"{\\\"transfers\\\":[],\\\"starting_xi\\\":[572,8,115,504,124,156,366,453,79,379,411],\\\"bench_order\\\":[250,112,52,173],\\\"captain\\\":411,\\\"vice_captain\\\":379,\\\"chip\\\":null,\\\"reasoning\\\":\\\"Squad is in decent shape with no urgent injuries. Banking free transfers (now 4, 5 max next week) for a possible chip or restructure by GW19. Haaland captain at Everton, Isak vice.\\\",\\\"updated_notes\\\":[\\\"GW18: no transfers, kept squad. 5 FT available at GW19.\\\",\\\"No chips used; first-half chips (wildcard/freehit/bboost/3xc) must be played by GW19 or lost.\\\",\\\"Bench: Leno, Van Hecke, Alysson (75% doubt), Thomas. Haaland C, Isak VC.\\\",\\\"Consider using wildcard or bboost in GW19.\\\"]}\",\"structured_output\":{\"transfers\":[],\"starting_xi\":[572,8,115,504,124,156,366,453,79,379,411],\"bench_order\":[250,112,52,173],\"captain\":411,\"vice_captain\":379,\"chip\":null,\"reasoning\":\"Squad is in decent shape with no urgent injuries. Banking free transfers (now 4, 5 max next week) for a possible chip or restructure by GW19. Haaland captain at Everton, Isak vice.\",\"updated_notes\":[\"GW18: no transfers, kept squad. 5 FT available at GW19.\",\"No chips used; first-half chips (wildcard/freehit/bboost/3xc) must be played by GW19 or lost.\",\"Bench: Leno, Van Hecke, Alysson (75% doubt), Thomas. Haaland C, Isak VC.\",\"Consider using wildcard or bboost in GW19.\"]},\"ttft_ms\":5267,\"type\":\"result\",\"duration_ms\":7757,\"uuid\":\"f487733a-3bdb-4e40-9685-ff822041fbbd\",\"ttft_stream_ms\":1397,\"time_to_request_ms\":50,\"time_to_request_phases_ms\":{\"other\":5,\"system_prompt\":0,\"resume_other\":0,\"process_user_input\":2,\"input_attachments\":2,\"input_hooks\":1,\"conversation_append\":0,\"tool_pool_refresh\":0,\"init_message\":1,\"init_frame_send\":0,\"engine_pickup\":1,\"loop_entry\":1,\"message_prep\":0,\"model_config_wait\":21,\"autocompact\":4,\"request_announcements\":8,\"query_setup\":0,\"model_gates\":0,\"tool_schema_build\":0,\"message_normalization\":1,\"client_creation\":1,\"request_build\":2},\"turn_start_resume_kind\":\"none\",\"process_turn_index\":0,\"time_to_request_loop_lag_ms\":0,\"time_to_request_cpu_ms\":51,\"time_to_request_major_faults\":0,\"process_rss_mib_turn_start\":123,\"process_anon_mib_turn_start\":35,\"process_rss_mib_result\":129,\"process_anon_mib_result\":31,\"process_peak_rss_mib\":133,\"process_cpu_ms_turn\":117,\"process_wall_ms_turn\":7757,\"tool_pool_build_count\":3,\"tool_pool_build_lapsed_count\":0,\"tool_pool_moved_at_lapse_count\":0,\"tool_pool_limit_ms\":30000,\"process_cpu_ms_streaming\":47,\"process_wall_ms_streaming\":6356,\"main_stream_count\":1,\"main_stream_event_count\":71,\"main_stream_chunk_count\":64,\"process_turn_states\":{\"main_stream\":{\"cpu_ms\":47,\"wall_ms\":6356,\"entries\":1},\"first_event_wait\":{\"cpu_ms\":15,\"wall_ms\":1347,\"entries\":1},\"before_first_request\":{\"cpu_ms\":51,\"wall_ms\":49,\"entries\":1},\"after_last_request\":{\"cpu_ms\":4,\"wall_ms\":5,\"entries\":1}},\"input_attachments_detail\":{\"slowest_producer\":\"deferred_tools_delta\",\"slowest_producer_ms\":1,\"cpu_ms\":2,\"major_faults\":0,\"setup_ms\":0,\"prompt_producers_ms\":0,\"ambient_start_ms\":0,\"ambient_wait_ms\":0,\"render_ms\":0,\"producers\":45,\"token_counts\":0},\"tool_schema_build_detail\":{\"betas_ms\":0,\"waits_ms\":0,\"placement_ms\":0,\"render_ms\":0,\"after_ms\":0,\"other_ms\":0,\"tools\":1,\"new_schemas\":1},\"message_normalization_detail\":{\"before_ms\":0,\"normalize_ms\":1,\"images_ms\":0,\"post_process_ms\":0,\"after_ms\":0,\"other_ms\":0,\"messages\":8,\"wire_messages\":2},\"request_build_detail\":{\"records_ms\":0,\"system_ms\":0,\"headers_ms\":1,\"cache_break_record_ms\":0,\"plans_ms\":0,\"retry_setup_ms\":0,\"sent_build_ms\":1,\"record_attempt_ms\":0,\"other_ms\":0,\"sent_build_safety_context_ms\":0,\"sent_build_cache_breakpoints_ms\":0,\"sent_build_surrogate_scan_ms\":0},\"first_content_frame_ms\":1397,\"time_to_request_from_spawn_ms\":56780,\"warm_spare_claimed\":false,\"flag_fetch_kick\":\"not_asked_warm\",\"time_origin_ms\":1798481379698.0378,\"queued_turn_count\":0,\"result_index\":0,\"process_start_tuning\":0}\n",
+  "raw_stderr": "",
+  "answer_text": "{\"transfers\": [], \"starting_xi\": [572, 8, 115, 504, 124, 156, 366, 453, 79, 379, 411], \"bench_order\": [250, 112, 52, 173], \"captain\": 411, \"vice_captain\": 379, \"chip\": null, \"reasoning\": \"Squad is in decent shape with no urgent injuries. Banking free transfers (now 4, 5 max next week) for a possible chip or restructure by GW19. Haaland captain at Everton, Isak vice.\", \"updated_notes\": [\"GW18: no transfers, kept squad. 5 FT available at GW19.\", \"No chips used; first-half chips (wildcard/freehit/bboost/3xc) must be played by GW19 or lost.\", \"Bench: Leno, Van Hecke, Alysson (75% doubt), Thomas. Haaland C, Isak VC.\", \"Consider using wildcard or bboost in GW19.\"]}",
+  "answer": {
+    "transfers": [],
+    "starting_xi": [
+      572,
+      8,
+      115,
+      504,
+      124,
+      156,
+      366,
+      453,
+      79,
+      379,
+      411
+    ],
+    "bench_order": [
+      250,
+      112,
+      52,
+      173
+    ],
+    "captain": 411,
+    "vice_captain": 379,
+    "chip": null,
+    "reasoning": "Squad is in decent shape with no urgent injuries. Banking free transfers (now 4, 5 max next week) for a possible chip or restructure by GW19. Haaland captain at Everton, Isak vice.",
+    "updated_notes": [
+      "GW18: no transfers, kept squad. 5 FT available at GW19.",
+      "No chips used; first-half chips (wildcard/freehit/bboost/3xc) must be played by GW19 or lost.",
+      "Bench: Leno, Van Hecke, Alysson (75% doubt), Thomas. Haaland C, Isak VC.",
+      "Consider using wildcard or bboost in GW19."
+    ]
+  },
+  "error": null,
+  "models_used": [
+    "claude-sonnet-5-5"
+  ],
+  "model_mismatch": false,
+  "input_tokens": 66041,
+  "cache_read_tokens": 0,
+  "cache_creation_tokens": 66039,
+  "output_tokens": 939,
+  "num_turns": 2,
+  "api_equivalent_usd": 0.27355,
+  "mock": false,
+  "errors": [],
+  "stale_picks": [],
+  "notes": []
+}

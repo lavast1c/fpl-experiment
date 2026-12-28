@@ -18,7 +18,7 @@
     "346": 65
   },
   "bank": 3,
-  "free_transfers": 1,
+  "free_transfers": 2,
   "chips_used": [],
   "lineup": {
     "starting_xi": [
@@ -30,9 +30,9 @@
       40,
       411,
       366,
-      68,
+      346,
       166,
-      346
+      68
     ],
     "bench_order": [
       109,

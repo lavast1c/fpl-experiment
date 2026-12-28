@@ -18,7 +18,7 @@
     "52": 51
   },
   "bank": 13,
-  "free_transfers": 4,
+  "free_transfers": 5,
   "chips_used": [],
   "lineup": {
     "starting_xi": [
@@ -36,8 +36,8 @@
     ],
     "bench_order": [
       250,
-      52,
       112,
+      52,
       173
     ],
     "captain": 411,

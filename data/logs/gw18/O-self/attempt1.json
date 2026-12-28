@@ -1,0 +1,96 @@
+{
+  "attempt": 1,
+  "retry_text": "",
+  "model_requested": "claude-opus-5-5",
+  "command": [
+    "/opt/node22/bin/claude",
+    "-p",
+    "--model",
+    "claude-opus-5-5",
+    "--effort",
+    "medium",
+    "--output-format",
+    "json",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--safe-mode",
+    "--no-session-persistence",
+    "--disable-slash-commands",
+    "--permission-mode",
+    "dontAsk",
+    "--system-prompt",
+    "<358 characters>",
+    "--json-schema",
+    "<812 characters>"
+  ],
+  "duration_ms": 28456,
+  "raw_stdout": "{\"duration_api_ms\":27808,\"stop_reason\":\"tool_use\",\"session_id\":\"2f18d62c-e71b-4775-ba86-df2f9005d291\",\"total_cost_usd\":0.585624,\"usage\":{\"input_tokens\":2,\"cache_creation_input_tokens\":66287,\"cache_read_input_tokens\":0,\"output_tokens\":2766,\"output_tokens_details\":{\"thinking_tokens\":2027},\"server_tool_use\":{\"web_search_requests\":0,\"web_fetch_requests\":0},\"service_tier\":\"standard\",\"cache_creation\":{\"ephemeral_1h_input_tokens\":66287,\"ephemeral_5m_input_tokens\":0},\"inference_geo\":\"global\",\"iterations\":[{\"input_tokens\":2,\"output_tokens\":2766,\"cache_read_input_tokens\":0,\"cache_creation_input_tokens\":66287,\"cache_creation\":{\"ephemeral_5m_input_tokens\":0,\"ephemeral_1h_input_tokens\":66287},\"type\":\"message\"}],\"speed\":\"standard\",\"fallback_credit\":null},\"modelUsage\":{\"claude-opus-5-5\":{\"inputTokens\":2,\"outputTokens\":2766,\"cacheReadInputTokens\":0,\"cacheCreationInputTokens\":66287,\"webSearchRequests\":0,\"costUSD\":0.585624,\"contextWindow\":1000000,\"maxOutputTokens\":128000,\"thinkingTokens\":2027,\"cacheCreationEphemeral5mInputTokens\":0,\"cacheCreationEphemeral1hInputTokens\":66287,\"canonicalModel\":\"claude-opus-5-5\",\"provider\":\"firstParty\",\"costBasis\":\"list\"}},\"permission_denials\":[],\"terminal_reason\":\"completed\",\"fast_mode_state\":\"off\",\"fast_mode_disabled_reason\":\"sdk_opt_in_required\",\"subagent_stats\":{\"spawned\":0,\"requested\":{\"background\":0,\"foreground\":0,\"unset\":0},\"started_in_background\":0,\"max_depth\":0,\"spawned_by_subagents\":0,\"completed\":0,\"failed\":0,\"killed\":{\"parent\":0,\"user\":0,\"system\":0},\"refused\":{\"depth_limit\":0,\"concurrency_limit\":0,\"budget\":0},\"by_type\":{}},\"safety_stops\":0,\"is_error\":false,\"num_turns\":2,\"subtype\":\"success\",\"api_error_status\":null,\"result\":\"{\\\"transfers\\\":[{\\\"out\\\":112,\\\"in\\\":330},{\\\"out\\\":173,\\\"in\\\":87},{\\\"out\\\":175,\\\"in\\\":60},{\\\"out\\\":68,\\\"in\\\":95}],\\\"starting_xi\\\":[82,115,504,330,124,366,453,95,411,166,346],\\\"bench_order\\\":[572,60,480,87],\\\"captain\\\":411,\\\"vice_captain\\\":453,\\\"chip\\\":\\\"wildcard\\\",\\\"reasoning\\\":\\\"The wildcard expires after GW19, so I'm using it now. Out go Van Hecke (TOT have hard fixtures), the two weak COV defenders and Tavernier. In come Bogle, Ajer, Hill and Dango, who all have good fixtures in GW18 and GW19. That gives me a strong bench for a bench boost in GW19. Haaland is captain.\\\",\\\"updated_notes\\\":[\\\"GW18: wildcard played. Sold Van Hecke, Thomas, van Ewijk and Tavernier. Bought Bogle (LEE), Ajer (BRE), Hill (BOU) and Dango (BRE). Bank about £0.1m.\\\",\\\"Plan: bench boost in GW19, because all 15 players have decent fixtures (BRE CRY H, LEE EVE H, BHA MUN H, LIV COV H, NFO FUL H). Free hit and bench boost expire after GW19.\\\",\\\"3 BHA players (De Cuyper, Vuskovic, Groß). 2 BRE (Kelleher, Ajer, Dango = 3 BRE). 2 LEE (Bogle, DCL).\\\",\\\"In GW19 start Kelleher (CRY H) over Tzolakis (SUN A).\\\",\\\"GW20 fixtures: BRE play ARS away, LEE play MCI at home. Use the chips again from GW20 (all reset).\\\"]}\",\"structured_output\":{\"transfers\":[{\"out\":112,\"in\":330},{\"out\":173,\"in\":87},{\"out\":175,\"in\":60},{\"out\":68,\"in\":95}],\"starting_xi\":[82,115,504,330,124,366,453,95,411,166,346],\"bench_order\":[572,60,480,87],\"captain\":411,\"vice_captain\":453,\"chip\":\"wildcard\",\"reasoning\":\"The wildcard expires after GW19, so I'm using it now. Out go Van Hecke (TOT have hard fixtures), the two weak COV defenders and Tavernier. In come Bogle, Ajer, Hill and Dango, who all have good fixtures in GW18 and GW19. That gives me a strong bench for a bench boost in GW19. Haaland is captain.\",\"updated_notes\":[\"GW18: wildcard played. Sold Van Hecke, Thomas, van Ewijk and Tavernier. Bought Bogle (LEE), Ajer (BRE), Hill (BOU) and Dango (BRE). Bank about £0.1m.\",\"Plan: bench boost in GW19, because all 15 players have decent fixtures (BRE CRY H, LEE EVE H, BHA MUN H, LIV COV H, NFO FUL H). Free hit and bench boost expire after GW19.\",\"3 BHA players (De Cuyper, Vuskovic, Groß). 2 BRE (Kelleher, Ajer, Dango = 3 BRE). 2 LEE (Bogle, DCL).\",\"In GW19 start Kelleher (CRY H) over Tzolakis (SUN A).\",\"GW20 fixtures: BRE play ARS away, LEE play MCI at home. Use the chips again from GW20 (all reset).\"]},\"ttft_ms\":22036,\"type\":\"result\",\"duration_ms\":27850,\"uuid\":\"12a43548-ea93-4854-bef9-4b468e8826d3\",\"ttft_stream_ms\":4627,\"time_to_request_ms\":41,\"time_to_request_phases_ms\":{\"other\":5,\"system_prompt\":0,\"resume_other\":0,\"process_user_input\":2,\"input_attachments\":3,\"input_hooks\":1,\"conversation_append\":0,\"tool_pool_refresh\":0,\"init_message\":1,\"init_frame_send\":1,\"engine_pickup\":0,\"loop_entry\":1,\"message_prep\":0,\"model_config_wait\":10,\"autocompact\":3,\"request_announcements\":8,\"query_setup\":1,\"model_gates\":0,\"tool_schema_build\":1,\"message_normalization\":1,\"client_creation\":1,\"request_build\":2},\"turn_start_resume_kind\":\"none\",\"process_turn_index\":0,\"time_to_request_loop_lag_ms\":0,\"time_to_request_cpu_ms\":43,\"time_to_request_major_faults\":0,\"process_rss_mib_turn_start\":122,\"process_anon_mib_turn_start\":34,\"process_rss_mib_result\":128,\"process_anon_mib_result\":30,\"process_peak_rss_mib\":132,\"process_cpu_ms_turn\":215,\"process_wall_ms_turn\":27849,\"tool_pool_build_count\":3,\"tool_pool_build_lapsed_count\":0,\"tool_pool_moved_at_lapse_count\":0,\"tool_pool_limit_ms\":30000,\"process_cpu_ms_streaming\":119,\"process_wall_ms_streaming\":23219,\"main_stream_count\":1,\"main_stream_event_count\":123,\"main_stream_chunk_count\":115,\"process_turn_states\":{\"main_stream\":{\"cpu_ms\":119,\"wall_ms\":23219,\"entries\":1},\"first_event_wait\":{\"cpu_ms\":49,\"wall_ms\":4585,\"entries\":1},\"before_first_request\":{\"cpu_ms\":43,\"wall_ms\":41,\"entries\":1},\"after_last_request\":{\"cpu_ms\":4,\"wall_ms\":4,\"entries\":1}},\"input_attachments_detail\":{\"slowest_producer\":\"deferred_tools_delta\",\"slowest_producer_ms\":1,\"cpu_ms\":2,\"major_faults\":0,\"setup_ms\":0,\"prompt_producers_ms\":0,\"ambient_start_ms\":0,\"ambient_wait_ms\":0,\"render_ms\":0,\"producers\":45,\"token_counts\":0},\"tool_schema_build_detail\":{\"betas_ms\":0,\"waits_ms\":1,\"placement_ms\":0,\"render_ms\":0,\"after_ms\":0,\"other_ms\":0,\"tools\":1,\"new_schemas\":1},\"message_normalization_detail\":{\"before_ms\":0,\"normalize_ms\":1,\"images_ms\":0,\"post_process_ms\":0,\"after_ms\":0,\"other_ms\":0,\"messages\":8,\"wire_messages\":2},\"request_build_detail\":{\"records_ms\":0,\"system_ms\":0,\"headers_ms\":1,\"cache_break_record_ms\":0,\"plans_ms\":0,\"retry_setup_ms\":0,\"sent_build_ms\":1,\"record_attempt_ms\":0,\"other_ms\":0,\"sent_build_safety_context_ms\":0,\"sent_build_cache_breakpoints_ms\":0,\"sent_build_surrogate_scan_ms\":0},\"first_content_frame_ms\":4627,\"time_to_request_from_spawn_ms\":86728,\"warm_spare_claimed\":false,\"flag_fetch_kick\":\"not_asked_warm\",\"time_origin_ms\":1798481409611.3628,\"queued_turn_count\":0,\"result_index\":0,\"process_start_tuning\":0}\n",
+  "raw_stderr": "",
+  "answer_text": "{\"transfers\": [{\"out\": 112, \"in\": 330}, {\"out\": 173, \"in\": 87}, {\"out\": 175, \"in\": 60}, {\"out\": 68, \"in\": 95}], \"starting_xi\": [82, 115, 504, 330, 124, 366, 453, 95, 411, 166, 346], \"bench_order\": [572, 60, 480, 87], \"captain\": 411, \"vice_captain\": 453, \"chip\": \"wildcard\", \"reasoning\": \"The wildcard expires after GW19, so I'm using it now. Out go Van Hecke (TOT have hard fixtures), the two weak COV defenders and Tavernier. In come Bogle, Ajer, Hill and Dango, who all have good fixtures in GW18 and GW19. That gives me a strong bench for a bench boost in GW19. Haaland is captain.\", \"updated_notes\": [\"GW18: wildcard played. Sold Van Hecke, Thomas, van Ewijk and Tavernier. Bought Bogle (LEE), Ajer (BRE), Hill (BOU) and Dango (BRE). Bank about \\u00a30.1m.\", \"Plan: bench boost in GW19, because all 15 players have decent fixtures (BRE CRY H, LEE EVE H, BHA MUN H, LIV COV H, NFO FUL H). Free hit and bench boost expire after GW19.\", \"3 BHA players (De Cuyper, Vuskovic, Gro\\u00df). 2 BRE (Kelleher, Ajer, Dango = 3 BRE). 2 LEE (Bogle, DCL).\", \"In GW19 start Kelleher (CRY H) over Tzolakis (SUN A).\", \"GW20 fixtures: BRE play ARS away, LEE play MCI at home. Use the chips again from GW20 (all reset).\"]}",
+  "answer": {
+    "transfers": [
+      {
+        "out": 112,
+        "in": 330
+      },
+      {
+        "out": 173,
+        "in": 87
+      },
+      {
+        "out": 175,
+        "in": 60
+      },
+      {
+        "out": 68,
+        "in": 95
+      }
+    ],
+    "starting_xi": [
+      82,
+      115,
+      504,
+      330,
+      124,
+      366,
+      453,
+      95,
+      411,
+      166,
+      346
+    ],
+    "bench_order": [
+      572,
+      60,
+      480,
+      87
+    ],
+    "captain": 411,
+    "vice_captain": 453,
+    "chip": "wildcard",
+    "reasoning": "The wildcard expires after GW19, so I'm using it now. Out go Van Hecke (TOT have hard fixtures), the two weak COV defenders and Tavernier. In come Bogle, Ajer, Hill and Dango, who all have good fixtures in GW18 and GW19. That gives me a strong bench for a bench boost in GW19. Haaland is captain.",
+    "updated_notes": [
+      "GW18: wildcard played. Sold Van Hecke, Thomas, van Ewijk and Tavernier. Bought Bogle (LEE), Ajer (BRE), Hill (BOU) and Dango (BRE). Bank about £0.1m.",
+      "Plan: bench boost in GW19, because all 15 players have decent fixtures (BRE CRY H, LEE EVE H, BHA MUN H, LIV COV H, NFO FUL H). Free hit and bench boost expire after GW19.",
+      "3 BHA players (De Cuyper, Vuskovic, Groß). 2 BRE (Kelleher, Ajer, Dango = 3 BRE). 2 LEE (Bogle, DCL).",
+      "In GW19 start Kelleher (CRY H) over Tzolakis (SUN A).",
+      "GW20 fixtures: BRE play ARS away, LEE play MCI at home. Use the chips again from GW20 (all reset)."
+    ]
+  },
+  "error": null,
+  "models_used": [
+    "claude-opus-5-5"
+  ],
+  "model_mismatch": false,
+  "input_tokens": 66289,
+  "cache_read_tokens": 0,
+  "cache_creation_tokens": 66287,
+  "output_tokens": 2766,
+  "num_turns": 2,
+  "api_equivalent_usd": 0.585624,
+  "mock": false,
+  "errors": [],
+  "stale_picks": [],
+  "notes": []
+}

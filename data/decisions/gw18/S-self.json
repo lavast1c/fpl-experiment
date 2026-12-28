@@ -1,0 +1,62 @@
+{
+  "team": "S-self",
+  "model": "claude-sonnet-5-5",
+  "memory": "self",
+  "gw": 18,
+  "prompt_version": "v2",
+  "effort": "medium",
+  "mock": false,
+  "decided_at": "2026-12-28T18:09:48+00:00",
+  "first_week": false,
+  "outcome": "accepted",
+  "attempts": 1,
+  "max_attempts": 3,
+  "errors_by_attempt": [
+    []
+  ],
+  "stale_picks": [],
+  "decision": {
+    "transfers": [],
+    "starting_xi": [
+      572,
+      8,
+      115,
+      504,
+      124,
+      156,
+      366,
+      453,
+      79,
+      379,
+      411
+    ],
+    "bench_order": [
+      250,
+      112,
+      52,
+      173
+    ],
+    "captain": 411,
+    "vice_captain": 379,
+    "chip": null,
+    "reasoning": "Squad is in decent shape with no urgent injuries. Banking free transfers (now 4, 5 max next week) for a possible chip or restructure by GW19. Haaland captain at Everton, Isak vice.",
+    "updated_notes": [
+      "GW18: no transfers, kept squad. 5 FT available at GW19.",
+      "No chips used; first-half chips (wildcard/freehit/bboost/3xc) must be played by GW19 or lost.",
+      "Bench: Leno, Van Hecke, Alysson (75% doubt), Thomas. Haaland C, Isak VC.",
+      "Consider using wildcard or bboost in GW19."
+    ]
+  },
+  "chip": null,
+  "transfers_made": 0,
+  "hit_points": 0,
+  "notes": [],
+  "model_mismatch": false,
+  "models_used": [
+    "claude-sonnet-5-5"
+  ],
+  "input_tokens": 66041,
+  "output_tokens": 939,
+  "duration_ms": 8406,
+  "expected_points": 43.1
+}

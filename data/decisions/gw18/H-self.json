@@ -1,0 +1,70 @@
+{
+  "team": "H-self",
+  "model": "claude-haiku-5-5",
+  "memory": "self",
+  "gw": 18,
+  "prompt_version": "v2",
+  "effort": "medium",
+  "mock": false,
+  "decided_at": "2026-12-28T18:09:19+00:00",
+  "first_week": false,
+  "outcome": "accepted",
+  "attempts": 1,
+  "max_attempts": 3,
+  "errors_by_attempt": [
+    []
+  ],
+  "stale_picks": [],
+  "decision": {
+    "transfers": [
+      {
+        "out": 79,
+        "in": 346
+      }
+    ],
+    "starting_xi": [
+      572,
+      60,
+      115,
+      449,
+      534,
+      15,
+      52,
+      366,
+      453,
+      346,
+      166
+    ],
+    "bench_order": [
+      384,
+      504,
+      236,
+      138
+    ],
+    "captain": 453,
+    "vice_captain": 166,
+    "chip": null,
+    "reasoning": "Sell Evanilson (form 2.7, poor returns) for Calvert-Lewin (form 6.2, 10.19 xG, LEE fixtures HUL A3, EVE H3, MCI H4). Bank stays £12.0m. Barnes captained (form 8.2, NFO H2). Alysson is 75% fit but kept in XI with form 7.0. Hold Donnarumma and Vuskovic as bench cover and keep wildcard and bboost for later.",
+    "updated_notes": [
+      "GW18: Evanilson sold for Calvert-Lewin (LEE, form 6.2). Bank about £12.0m, 0 free transfers left next GW (1 gained).",
+      "Captain Barnes (form 8.2) vs NFO H; vice N.Jackson (form 6.0, AVL vs LIV H4).",
+      "Check Alysson fitness (75%); if out, Dewsbury-Hall is the first outfield sub.",
+      "Hume fixtures MUN A, HUL H, LIV H, all fine.",
+      "Lindelof out to 2 Jan, Truffert and Kerkez suspended to 2 Jan, Virgil 25%, Gudmundsson 50%, Justin fine.",
+      "Keep wildcard and bboost for later GWs (second-half chips available from GW20).",
+      "Donnarumma is GK bench cover; Vuskovic is 5th DEF bench; Kostoulas is FWD bench 4."
+    ]
+  },
+  "chip": null,
+  "transfers_made": 1,
+  "hit_points": 0,
+  "notes": [],
+  "model_mismatch": false,
+  "models_used": [
+    "claude-haiku-5-5"
+  ],
+  "input_tokens": 66287,
+  "output_tokens": 1960,
+  "duration_ms": 8506,
+  "expected_points": 39.47
+}
