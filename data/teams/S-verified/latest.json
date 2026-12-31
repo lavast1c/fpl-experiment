@@ -18,7 +18,7 @@
     "453": 67
   },
   "bank": 35,
-  "free_transfers": 4,
+  "free_transfers": 5,
   "chips_used": [],
   "lineup": {
     "starting_xi": [
@@ -36,9 +36,9 @@
     ],
     "bench_order": [
       250,
+      173,
       156,
-      101,
-      173
+      101
     ],
     "captain": 411,
     "vice_captain": 166

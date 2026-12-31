@@ -1,6 +1,6 @@
 {
   "kind": "verified",
-  "next_id": 9,
+  "next_id": 10,
   "lessons": [
     {
       "id": "L1",
@@ -148,6 +148,14 @@
       "id": "L8",
       "text": "Start the goalkeeper with the easier fixture each week when both keepers are nailed starters.",
       "created_gw": 14,
+      "status": "dropped_by_agent",
+      "uses": [],
+      "ended_gw": 19
+    },
+    {
+      "id": "L9",
+      "text": "In the last gameweek before a half-season chip deadline, play one expiring chip; if it's Bench Boost, use free transfers to strengthen the bench.",
+      "created_gw": 19,
       "status": "active",
       "uses": []
     }

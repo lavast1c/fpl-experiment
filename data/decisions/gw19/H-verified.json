@@ -1,0 +1,71 @@
+{
+  "team": "H-verified",
+  "model": "claude-haiku-5-5",
+  "memory": "verified",
+  "gw": 19,
+  "prompt_version": "v2",
+  "effort": "medium",
+  "mock": false,
+  "decided_at": "2026-12-31T21:09:43+00:00",
+  "first_week": false,
+  "outcome": "accepted",
+  "attempts": 1,
+  "max_attempts": 3,
+  "errors_by_attempt": [
+    []
+  ],
+  "stale_picks": [],
+  "decision": {
+    "transfers": [
+      {
+        "out": 79,
+        "in": 346,
+        "out_lesson_ids": [],
+        "in_lesson_ids": []
+      }
+    ],
+    "starting_xi": [
+      567,
+      60,
+      115,
+      504,
+      366,
+      400,
+      453,
+      45,
+      411,
+      166,
+      346
+    ],
+    "bench_order": [
+      572,
+      334,
+      449,
+      236
+    ],
+    "captain": 411,
+    "vice_captain": 453,
+    "chip": null,
+    "reasoning": "Evanilson (form 1.8, benched) is swapped for Calvert-Lewin (form 6.0, xG 11.0, fixtures EVE, MCI, TOT all winnable). Starting McGinn (form 4.8) over Dewsbury-Hall (form 3.3) gives a 3-4-3 with Hill, who is 75% fit, still starting. Haaland captained against TOT at home; Barnes vice. No chip: the squad is sound and chips are better saved for later gameweeks.",
+    "lessons": {
+      "keep": [
+        "L1",
+        "L2"
+      ],
+      "new": []
+    },
+    "captain_lesson_ids": []
+  },
+  "chip": null,
+  "transfers_made": 1,
+  "hit_points": 0,
+  "notes": [],
+  "model_mismatch": false,
+  "models_used": [
+    "claude-haiku-5-5"
+  ],
+  "input_tokens": 66940,
+  "output_tokens": 3882,
+  "duration_ms": 17816,
+  "expected_points": 43.03
+}

@@ -1,0 +1,84 @@
+{
+  "attempt": 1,
+  "retry_text": "",
+  "model_requested": "claude-opus-5-5",
+  "command": [
+    "/opt/node22/bin/claude",
+    "-p",
+    "--model",
+    "claude-opus-5-5",
+    "--effort",
+    "medium",
+    "--output-format",
+    "json",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--safe-mode",
+    "--no-session-persistence",
+    "--disable-slash-commands",
+    "--permission-mode",
+    "dontAsk",
+    "--system-prompt",
+    "<358 characters>",
+    "--json-schema",
+    "<812 characters>"
+  ],
+  "duration_ms": 18222,
+  "raw_stdout": "{\"duration_api_ms\":17645,\"stop_reason\":\"tool_use\",\"session_id\":\"ff1ef1fb-c705-405f-a2ae-00afac21b567\",\"total_cost_usd\":0.55986,\"usage\":{\"input_tokens\":2,\"cache_creation_input_tokens\":66729,\"cache_read_input_tokens\":0,\"output_tokens\":1301,\"output_tokens_details\":{\"thinking_tokens\":608},\"server_tool_use\":{\"web_search_requests\":0,\"web_fetch_requests\":0},\"service_tier\":\"standard\",\"cache_creation\":{\"ephemeral_1h_input_tokens\":66729,\"ephemeral_5m_input_tokens\":0},\"inference_geo\":\"global\",\"iterations\":[{\"input_tokens\":2,\"output_tokens\":1301,\"cache_read_input_tokens\":0,\"cache_creation_input_tokens\":66729,\"cache_creation\":{\"ephemeral_5m_input_tokens\":0,\"ephemeral_1h_input_tokens\":66729},\"type\":\"message\"}],\"speed\":\"standard\",\"fallback_credit\":null},\"modelUsage\":{\"claude-opus-5-5\":{\"inputTokens\":2,\"outputTokens\":1301,\"cacheReadInputTokens\":0,\"cacheCreationInputTokens\":66729,\"webSearchRequests\":0,\"costUSD\":0.55986,\"contextWindow\":1000000,\"maxOutputTokens\":128000,\"thinkingTokens\":608,\"cacheCreationEphemeral5mInputTokens\":0,\"cacheCreationEphemeral1hInputTokens\":66729,\"canonicalModel\":\"claude-opus-5-5\",\"provider\":\"firstParty\",\"costBasis\":\"list\"}},\"permission_denials\":[],\"terminal_reason\":\"completed\",\"fast_mode_state\":\"off\",\"fast_mode_disabled_reason\":\"sdk_opt_in_required\",\"subagent_stats\":{\"spawned\":0,\"requested\":{\"background\":0,\"foreground\":0,\"unset\":0},\"started_in_background\":0,\"max_depth\":0,\"spawned_by_subagents\":0,\"completed\":0,\"failed\":0,\"killed\":{\"parent\":0,\"user\":0,\"system\":0},\"refused\":{\"depth_limit\":0,\"concurrency_limit\":0,\"budget\":0},\"by_type\":{}},\"safety_stops\":0,\"is_error\":false,\"num_turns\":2,\"subtype\":\"success\",\"api_error_status\":null,\"result\":\"{\\\"transfers\\\":[{\\\"out\\\":60,\\\"in\\\":362}],\\\"starting_xi\\\":[82,115,504,330,362,366,453,124,480,411,166],\\\"bench_order\\\":[572,346,95,87],\\\"captain\\\":411,\\\"vice_captain\\\":453,\\\"chip\\\":\\\"bboost\\\",\\\"reasoning\\\":\\\"I'm playing bench boost now because it expires after GW19. I sold Hill, who is 75% doubtful with a head injury, and bought Jacquet: Liverpool are at home to Coventry, a strong clean-sheet chance, and he is a nailed starter. Haaland is captain against Spurs at home. Barnes is vice-captain because he is in top form. With bench boost every player scores, so the starting order matters very little.\\\",\\\"updated_notes\\\":[\\\"GW19: played bench boost. Sold Hill and bought Jacquet (LIV DEF, 5.3). Bank is now about 0.8.\\\",\\\"Clubs: BHA 3 (De Cuyper, Vuskovic, Groß), BRE 3 (Kelleher, Ajer, Dango), LEE 2, LIV 2 (Wirtz, Jacquet).\\\",\\\"Free hit is lost after GW19. All chips reset from GW20 (wildcard, free hit, bench boost, triple captain).\\\",\\\"GW20 is a tough week for BRE (ARS away) and LEE (MCI at home). Consider starting Tzolakis (NFO away) over Kelleher. BRE players are weak GW20-21 (ARS, BHA).\\\",\\\"Liverpool fixtures are good: SUN away, then CRY at home.\\\"]}\",\"structured_output\":{\"transfers\":[{\"out\":60,\"in\":362}],\"starting_xi\":[82,115,504,330,362,366,453,124,480,411,166],\"bench_order\":[572,346,95,87],\"captain\":411,\"vice_captain\":453,\"chip\":\"bboost\",\"reasoning\":\"I'm playing bench boost now because it expires after GW19. I sold Hill, who is 75% doubtful with a head injury, and bought Jacquet: Liverpool are at home to Coventry, a strong clean-sheet chance, and he is a nailed starter. Haaland is captain against Spurs at home. Barnes is vice-captain because he is in top form. With bench boost every player scores, so the starting order matters very little.\",\"updated_notes\":[\"GW19: played bench boost. Sold Hill and bought Jacquet (LIV DEF, 5.3). Bank is now about 0.8.\",\"Clubs: BHA 3 (De Cuyper, Vuskovic, Groß), BRE 3 (Kelleher, Ajer, Dango), LEE 2, LIV 2 (Wirtz, Jacquet).\",\"Free hit is lost after GW19. All chips reset from GW20 (wildcard, free hit, bench boost, triple captain).\",\"GW20 is a tough week for BRE (ARS away) and LEE (MCI at home). Consider starting Tzolakis (NFO away) over Kelleher. BRE players are weak GW20-21 (ARS, BHA).\",\"Liverpool fixtures are good: SUN away, then CRY at home.\"]},\"ttft_ms\":12014,\"type\":\"result\",\"duration_ms\":17686,\"uuid\":\"8acae68a-b662-47c3-81a6-b6c6f357250e\",\"ttft_stream_ms\":5745,\"time_to_request_ms\":39,\"time_to_request_phases_ms\":{\"other\":4,\"system_prompt\":0,\"resume_other\":0,\"process_user_input\":2,\"input_attachments\":2,\"input_hooks\":0,\"conversation_append\":1,\"tool_pool_refresh\":0,\"init_message\":1,\"init_frame_send\":0,\"engine_pickup\":0,\"loop_entry\":1,\"message_prep\":0,\"model_config_wait\":13,\"autocompact\":3,\"request_announcements\":8,\"query_setup\":0,\"model_gates\":0,\"tool_schema_build\":1,\"message_normalization\":0,\"client_creation\":2,\"request_build\":1},\"turn_start_resume_kind\":\"none\",\"process_turn_index\":0,\"time_to_request_loop_lag_ms\":0,\"time_to_request_cpu_ms\":41,\"time_to_request_major_faults\":0,\"process_rss_mib_turn_start\":123,\"process_anon_mib_turn_start\":35,\"process_rss_mib_result\":127,\"process_anon_mib_result\":29,\"process_peak_rss_mib\":134,\"process_cpu_ms_turn\":152,\"process_wall_ms_turn\":17686,\"tool_pool_build_count\":3,\"tool_pool_build_lapsed_count\":0,\"tool_pool_moved_at_lapse_count\":0,\"tool_pool_limit_ms\":30000,\"process_cpu_ms_streaming\":77,\"process_wall_ms_streaming\":11937,\"main_stream_count\":1,\"main_stream_event_count\":111,\"main_stream_chunk_count\":103,\"process_turn_states\":{\"main_stream\":{\"cpu_ms\":77,\"wall_ms\":11937,\"entries\":1},\"first_event_wait\":{\"cpu_ms\":29,\"wall_ms\":5705,\"entries\":1},\"before_first_request\":{\"cpu_ms\":41,\"wall_ms\":39,\"entries\":1},\"after_last_request\":{\"cpu_ms\":5,\"wall_ms\":5,\"entries\":1}},\"input_attachments_detail\":{\"slowest_producer\":\"deferred_tools_delta\",\"slowest_producer_ms\":1,\"cpu_ms\":2,\"major_faults\":0,\"setup_ms\":0,\"prompt_producers_ms\":0,\"ambient_start_ms\":0,\"ambient_wait_ms\":0,\"render_ms\":0,\"producers\":45,\"token_counts\":0},\"tool_schema_build_detail\":{\"betas_ms\":0,\"waits_ms\":0,\"placement_ms\":0,\"render_ms\":1,\"after_ms\":0,\"other_ms\":0,\"tools\":1,\"new_schemas\":1},\"message_normalization_detail\":{\"before_ms\":0,\"normalize_ms\":0,\"images_ms\":0,\"post_process_ms\":0,\"after_ms\":0,\"other_ms\":0,\"messages\":8,\"wire_messages\":2},\"request_build_detail\":{\"records_ms\":0,\"system_ms\":0,\"headers_ms\":0,\"cache_break_record_ms\":1,\"plans_ms\":0,\"retry_setup_ms\":0,\"sent_build_ms\":0,\"record_attempt_ms\":0,\"other_ms\":0,\"sent_build_safety_context_ms\":0,\"sent_build_cache_breakpoints_ms\":0,\"sent_build_surrogate_scan_ms\":0},\"first_content_frame_ms\":5745,\"time_to_request_from_spawn_ms\":112270,\"warm_spare_claimed\":false,\"flag_fetch_kick\":\"not_asked_warm\",\"time_origin_ms\":1798751435249.8887,\"queued_turn_count\":0,\"result_index\":0,\"process_start_tuning\":0}\n",
+  "raw_stderr": "",
+  "answer_text": "{\"transfers\": [{\"out\": 60, \"in\": 362}], \"starting_xi\": [82, 115, 504, 330, 362, 366, 453, 124, 480, 411, 166], \"bench_order\": [572, 346, 95, 87], \"captain\": 411, \"vice_captain\": 453, \"chip\": \"bboost\", \"reasoning\": \"I'm playing bench boost now because it expires after GW19. I sold Hill, who is 75% doubtful with a head injury, and bought Jacquet: Liverpool are at home to Coventry, a strong clean-sheet chance, and he is a nailed starter. Haaland is captain against Spurs at home. Barnes is vice-captain because he is in top form. With bench boost every player scores, so the starting order matters very little.\", \"updated_notes\": [\"GW19: played bench boost. Sold Hill and bought Jacquet (LIV DEF, 5.3). Bank is now about 0.8.\", \"Clubs: BHA 3 (De Cuyper, Vuskovic, Gro\\u00df), BRE 3 (Kelleher, Ajer, Dango), LEE 2, LIV 2 (Wirtz, Jacquet).\", \"Free hit is lost after GW19. All chips reset from GW20 (wildcard, free hit, bench boost, triple captain).\", \"GW20 is a tough week for BRE (ARS away) and LEE (MCI at home). Consider starting Tzolakis (NFO away) over Kelleher. BRE players are weak GW20-21 (ARS, BHA).\", \"Liverpool fixtures are good: SUN away, then CRY at home.\"]}",
+  "answer": {
+    "transfers": [
+      {
+        "out": 60,
+        "in": 362
+      }
+    ],
+    "starting_xi": [
+      82,
+      115,
+      504,
+      330,
+      362,
+      366,
+      453,
+      124,
+      480,
+      411,
+      166
+    ],
+    "bench_order": [
+      572,
+      346,
+      95,
+      87
+    ],
+    "captain": 411,
+    "vice_captain": 453,
+    "chip": "bboost",
+    "reasoning": "I'm playing bench boost now because it expires after GW19. I sold Hill, who is 75% doubtful with a head injury, and bought Jacquet: Liverpool are at home to Coventry, a strong clean-sheet chance, and he is a nailed starter. Haaland is captain against Spurs at home. Barnes is vice-captain because he is in top form. With bench boost every player scores, so the starting order matters very little.",
+    "updated_notes": [
+      "GW19: played bench boost. Sold Hill and bought Jacquet (LIV DEF, 5.3). Bank is now about 0.8.",
+      "Clubs: BHA 3 (De Cuyper, Vuskovic, Groß), BRE 3 (Kelleher, Ajer, Dango), LEE 2, LIV 2 (Wirtz, Jacquet).",
+      "Free hit is lost after GW19. All chips reset from GW20 (wildcard, free hit, bench boost, triple captain).",
+      "GW20 is a tough week for BRE (ARS away) and LEE (MCI at home). Consider starting Tzolakis (NFO away) over Kelleher. BRE players are weak GW20-21 (ARS, BHA).",
+      "Liverpool fixtures are good: SUN away, then CRY at home."
+    ]
+  },
+  "error": null,
+  "models_used": [
+    "claude-opus-5-5"
+  ],
+  "model_mismatch": false,
+  "input_tokens": 66731,
+  "cache_read_tokens": 0,
+  "cache_creation_tokens": 66729,
+  "output_tokens": 1301,
+  "num_turns": 2,
+  "api_equivalent_usd": 0.55986,
+  "mock": false,
+  "errors": [],
+  "stale_picks": [],
+  "notes": []
+}

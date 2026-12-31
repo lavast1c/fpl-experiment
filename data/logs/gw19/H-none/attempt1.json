@@ -1,0 +1,72 @@
+{
+  "attempt": 1,
+  "retry_text": "",
+  "model_requested": "claude-haiku-5-5",
+  "command": [
+    "/opt/node22/bin/claude",
+    "-p",
+    "--model",
+    "claude-haiku-5-5",
+    "--effort",
+    "medium",
+    "--output-format",
+    "json",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--safe-mode",
+    "--no-session-persistence",
+    "--disable-slash-commands",
+    "--permission-mode",
+    "dontAsk",
+    "--system-prompt",
+    "<358 characters>",
+    "--json-schema",
+    "<730 characters>"
+  ],
+  "duration_ms": 7818,
+  "raw_stdout": "{\"duration_api_ms\":7170,\"stop_reason\":\"tool_use\",\"session_id\":\"8f63ab26-55e6-43fb-9c39-d7441de3f928\",\"total_cost_usd\":0.013997599999999999,\"usage\":{\"input_tokens\":2,\"cache_creation_input_tokens\":65852,\"cache_read_input_tokens\":0,\"output_tokens\":1654,\"output_tokens_details\":{\"thinking_tokens\":1223},\"server_tool_use\":{\"web_search_requests\":0,\"web_fetch_requests\":0},\"service_tier\":\"standard\",\"cache_creation\":{\"ephemeral_1h_input_tokens\":65852,\"ephemeral_5m_input_tokens\":0},\"inference_geo\":\"global\",\"iterations\":[{\"input_tokens\":2,\"output_tokens\":1654,\"cache_read_input_tokens\":0,\"cache_creation_input_tokens\":65852,\"cache_creation\":{\"ephemeral_5m_input_tokens\":0,\"ephemeral_1h_input_tokens\":65852},\"type\":\"message\"}],\"speed\":\"standard\",\"fallback_credit\":null},\"modelUsage\":{\"claude-haiku-5-5\":{\"inputTokens\":2,\"outputTokens\":1654,\"cacheReadInputTokens\":0,\"cacheCreationInputTokens\":65852,\"webSearchRequests\":0,\"costUSD\":0.013997599999999999,\"contextWindow\":1000000,\"maxOutputTokens\":128000,\"thinkingTokens\":1223,\"cacheCreationEphemeral5mInputTokens\":0,\"cacheCreationEphemeral1hInputTokens\":65852,\"canonicalModel\":\"claude-haiku-5-5\",\"provider\":\"firstParty\",\"costBasis\":\"list\"}},\"permission_denials\":[],\"terminal_reason\":\"completed\",\"fast_mode_state\":\"off\",\"fast_mode_disabled_reason\":\"sdk_opt_in_required\",\"subagent_stats\":{\"spawned\":0,\"requested\":{\"background\":0,\"foreground\":0,\"unset\":0},\"started_in_background\":0,\"max_depth\":0,\"spawned_by_subagents\":0,\"completed\":0,\"failed\":0,\"killed\":{\"parent\":0,\"user\":0,\"system\":0},\"refused\":{\"depth_limit\":0,\"concurrency_limit\":0,\"budget\":0},\"by_type\":{}},\"safety_stops\":0,\"is_error\":false,\"num_turns\":2,\"subtype\":\"success\",\"api_error_status\":null,\"result\":\"{\\\"transfers\\\":[],\\\"starting_xi\\\":[385,334,115,449,504,156,400,427,453,346,411],\\\"bench_order\\\":[572,87,236,79],\\\"captain\\\":411,\\\"vice_captain\\\":453,\\\"chip\\\":null,\\\"reasoning\\\":\\\"No transfer: the £0.2m bank and a single free transfer leave no clear upgrade worth banking a hit or spending a free transfer on. Haaland (79% owned, strong xG, 3 fixtures) captains; Barnes (form 9.2, NEW) is vice. Keeping the free transfer saved for the next gameweek. Starting 4-4-2 with the in-form Muharemović, De Cuyper, Hall and Vuskovic defence. Bench: Tzolakis as substitute keeper, then Ajer, Dewsbury-Hall and Evanilson.\\\"}\",\"structured_output\":{\"transfers\":[],\"starting_xi\":[385,334,115,449,504,156,400,427,453,346,411],\"bench_order\":[572,87,236,79],\"captain\":411,\"vice_captain\":453,\"chip\":null,\"reasoning\":\"No transfer: the £0.2m bank and a single free transfer leave no clear upgrade worth banking a hit or spending a free transfer on. Haaland (79% owned, strong xG, 3 fixtures) captains; Barnes (form 9.2, NEW) is vice. Keeping the free transfer saved for the next gameweek. Starting 4-4-2 with the in-form Muharemović, De Cuyper, Hall and Vuskovic defence. Bench: Tzolakis as substitute keeper, then Ajer, Dewsbury-Hall and Evanilson.\"},\"ttft_ms\":5708,\"type\":\"result\",\"duration_ms\":7274,\"uuid\":\"91c9a011-87ea-49dc-a3b3-6f190d7735e8\",\"ttft_stream_ms\":592,\"time_to_request_ms\":103,\"time_to_request_phases_ms\":{\"other\":7,\"system_prompt\":0,\"resume_other\":1,\"process_user_input\":2,\"input_attachments\":3,\"input_hooks\":2,\"conversation_append\":0,\"tool_pool_refresh\":0,\"init_message\":2,\"init_frame_send\":0,\"engine_pickup\":1,\"loop_entry\":1,\"message_prep\":0,\"model_config_wait\":62,\"autocompact\":4,\"request_announcements\":12,\"query_setup\":0,\"model_gates\":1,\"tool_schema_build\":0,\"message_normalization\":1,\"client_creation\":2,\"request_build\":2},\"turn_start_resume_kind\":\"none\",\"process_turn_index\":0,\"time_to_request_loop_lag_ms\":3,\"time_to_request_cpu_ms\":62,\"time_to_request_major_faults\":8,\"process_rss_mib_turn_start\":125,\"process_anon_mib_turn_start\":37,\"process_rss_mib_result\":127,\"process_anon_mib_result\":29,\"process_peak_rss_mib\":134,\"process_cpu_ms_turn\":142,\"process_wall_ms_turn\":7273,\"tool_pool_build_count\":3,\"tool_pool_build_lapsed_count\":0,\"tool_pool_moved_at_lapse_count\":0,\"tool_pool_limit_ms\":30000,\"process_cpu_ms_streaming\":61,\"process_wall_ms_streaming\":6677,\"main_stream_count\":1,\"main_stream_event_count\":68,\"main_stream_chunk_count\":60,\"process_turn_states\":{\"main_stream\":{\"cpu_ms\":61,\"wall_ms\":6677,\"entries\":1},\"first_event_wait\":{\"cpu_ms\":15,\"wall_ms\":489,\"entries\":1},\"before_first_request\":{\"cpu_ms\":61,\"wall_ms\":103,\"entries\":1},\"after_last_request\":{\"cpu_ms\":5,\"wall_ms\":4,\"entries\":1}},\"input_attachments_detail\":{\"slowest_producer\":\"deferred_tools_delta\",\"slowest_producer_ms\":1,\"cpu_ms\":4,\"major_faults\":6,\"setup_ms\":0,\"prompt_producers_ms\":0,\"ambient_start_ms\":0,\"ambient_wait_ms\":0,\"render_ms\":0,\"producers\":45,\"token_counts\":0},\"tool_schema_build_detail\":{\"betas_ms\":0,\"waits_ms\":0,\"placement_ms\":0,\"render_ms\":0,\"after_ms\":0,\"other_ms\":0,\"tools\":1,\"new_schemas\":1},\"message_normalization_detail\":{\"before_ms\":0,\"normalize_ms\":1,\"images_ms\":0,\"post_process_ms\":0,\"after_ms\":0,\"other_ms\":0,\"messages\":9,\"wire_messages\":2},\"request_build_detail\":{\"records_ms\":0,\"system_ms\":0,\"headers_ms\":1,\"cache_break_record_ms\":0,\"plans_ms\":0,\"retry_setup_ms\":1,\"sent_build_ms\":0,\"record_attempt_ms\":0,\"other_ms\":0,\"sent_build_safety_context_ms\":0,\"sent_build_cache_breakpoints_ms\":0,\"sent_build_surrogate_scan_ms\":0},\"first_content_frame_ms\":593,\"time_to_request_from_spawn_ms\":17546,\"warm_spare_claimed\":false,\"flag_fetch_kick\":\"not_asked_warm\",\"time_origin_ms\":1798751340452.552,\"queued_turn_count\":0,\"result_index\":0,\"process_start_tuning\":0}\n",
+  "raw_stderr": "",
+  "answer_text": "{\"transfers\": [], \"starting_xi\": [385, 334, 115, 449, 504, 156, 400, 427, 453, 346, 411], \"bench_order\": [572, 87, 236, 79], \"captain\": 411, \"vice_captain\": 453, \"chip\": null, \"reasoning\": \"No transfer: the \\u00a30.2m bank and a single free transfer leave no clear upgrade worth banking a hit or spending a free transfer on. Haaland (79% owned, strong xG, 3 fixtures) captains; Barnes (form 9.2, NEW) is vice. Keeping the free transfer saved for the next gameweek. Starting 4-4-2 with the in-form Muharemovi\\u0107, De Cuyper, Hall and Vuskovic defence. Bench: Tzolakis as substitute keeper, then Ajer, Dewsbury-Hall and Evanilson.\"}",
+  "answer": {
+    "transfers": [],
+    "starting_xi": [
+      385,
+      334,
+      115,
+      449,
+      504,
+      156,
+      400,
+      427,
+      453,
+      346,
+      411
+    ],
+    "bench_order": [
+      572,
+      87,
+      236,
+      79
+    ],
+    "captain": 411,
+    "vice_captain": 453,
+    "chip": null,
+    "reasoning": "No transfer: the £0.2m bank and a single free transfer leave no clear upgrade worth banking a hit or spending a free transfer on. Haaland (79% owned, strong xG, 3 fixtures) captains; Barnes (form 9.2, NEW) is vice. Keeping the free transfer saved for the next gameweek. Starting 4-4-2 with the in-form Muharemović, De Cuyper, Hall and Vuskovic defence. Bench: Tzolakis as substitute keeper, then Ajer, Dewsbury-Hall and Evanilson."
+  },
+  "error": null,
+  "models_used": [
+    "claude-haiku-5-5"
+  ],
+  "model_mismatch": false,
+  "input_tokens": 65854,
+  "cache_read_tokens": 0,
+  "cache_creation_tokens": 65852,
+  "output_tokens": 1654,
+  "num_turns": 2,
+  "api_equivalent_usd": 0.013997599999999999,
+  "mock": false,
+  "errors": [],
+  "stale_picks": [],
+  "notes": []
+}

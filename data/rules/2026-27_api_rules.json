@@ -67,9 +67,9 @@
       "timezone": "UTC",
       "static_content_url": "https://fantasy.premierleague.com/gcs/plfpl-prod-static-content/plfpl-production/2026_27/",
       "price_change_deadlines": [
-        "2026-12-29T00:00:00Z",
-        "2026-12-30T00:00:00Z",
-        "2026-12-31T00:00:00Z"
+        "2027-01-01T00:00:00Z",
+        "2027-01-02T00:00:00Z",
+        "2027-01-03T00:00:00Z"
       ]
     },
     "rules": {
@@ -133,7 +133,7 @@
       ]
     },
     "status": {
-      "price_change_last_updated": "2026-12-28T14:50:13.100376Z"
+      "price_change_last_updated": "2026-12-31T14:50:13.473135Z"
     },
     "scoring": {
       "long_play": 2,
@@ -392,6 +392,6 @@
     }
   ],
   "number_of_gameweeks": 38,
-  "number_of_players": 691,
-  "source_file": "gw18/bootstrap-static_20261228T150907Z.json.gz"
+  "number_of_players": 695,
+  "source_file": "gw19/bootstrap-static_20261231T150858Z.json.gz"
 }

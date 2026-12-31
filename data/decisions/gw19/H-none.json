@@ -1,0 +1,56 @@
+{
+  "team": "H-none",
+  "model": "claude-haiku-5-5",
+  "memory": "none",
+  "gw": 19,
+  "prompt_version": "v2",
+  "effort": "medium",
+  "mock": false,
+  "decided_at": "2026-12-31T21:09:08+00:00",
+  "first_week": false,
+  "outcome": "accepted",
+  "attempts": 1,
+  "max_attempts": 3,
+  "errors_by_attempt": [
+    []
+  ],
+  "stale_picks": [],
+  "decision": {
+    "transfers": [],
+    "starting_xi": [
+      385,
+      334,
+      115,
+      449,
+      504,
+      156,
+      400,
+      427,
+      453,
+      346,
+      411
+    ],
+    "bench_order": [
+      572,
+      87,
+      236,
+      79
+    ],
+    "captain": 411,
+    "vice_captain": 453,
+    "chip": null,
+    "reasoning": "No transfer: the £0.2m bank and a single free transfer leave no clear upgrade worth banking a hit or spending a free transfer on. Haaland (79% owned, strong xG, 3 fixtures) captains; Barnes (form 9.2, NEW) is vice. Keeping the free transfer saved for the next gameweek. Starting 4-4-2 with the in-form Muharemović, De Cuyper, Hall and Vuskovic defence. Bench: Tzolakis as substitute keeper, then Ajer, Dewsbury-Hall and Evanilson."
+  },
+  "chip": null,
+  "transfers_made": 0,
+  "hit_points": 0,
+  "notes": [],
+  "model_mismatch": false,
+  "models_used": [
+    "claude-haiku-5-5"
+  ],
+  "input_tokens": 65854,
+  "output_tokens": 1654,
+  "duration_ms": 7818,
+  "expected_points": 45.01
+}

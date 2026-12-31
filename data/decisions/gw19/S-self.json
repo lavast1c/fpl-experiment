@@ -1,0 +1,70 @@
+{
+  "team": "S-self",
+  "model": "claude-sonnet-5-5",
+  "memory": "self",
+  "gw": 19,
+  "prompt_version": "v2",
+  "effort": "medium",
+  "mock": false,
+  "decided_at": "2026-12-31T21:10:07+00:00",
+  "first_week": false,
+  "outcome": "accepted",
+  "attempts": 1,
+  "max_attempts": 3,
+  "errors_by_attempt": [
+    []
+  ],
+  "stale_picks": [],
+  "decision": {
+    "transfers": [
+      {
+        "out": 112,
+        "in": 31
+      },
+      {
+        "out": 173,
+        "in": 330
+      }
+    ],
+    "starting_xi": [
+      572,
+      8,
+      115,
+      504,
+      330,
+      124,
+      366,
+      453,
+      411,
+      379,
+      79
+    ],
+    "bench_order": [
+      250,
+      31,
+      156,
+      52
+    ],
+    "captain": 411,
+    "vice_captain": 379,
+    "chip": "bboost",
+    "reasoning": "Last chance for first-half chips. Bench boost with the bench upgraded to players with good fixtures (Konsa vs Ipswich at home, Bogle vs Everton at home). Haaland captain at home to Spurs.",
+    "updated_notes": [
+      "GW19: played bench boost; transfers Van Hecke->Konsa, Thomas->Bogle.",
+      "Chips reset for second half (GW20-38): wildcard, freehit, bboost, 3xc all available.",
+      "3 free transfers likely saved? Used 2 of 5 FT in GW19 (bench boost does not remove the FT)."
+    ]
+  },
+  "chip": "bboost",
+  "transfers_made": 2,
+  "hit_points": 0,
+  "notes": [],
+  "model_mismatch": false,
+  "models_used": [
+    "claude-sonnet-5-5"
+  ],
+  "input_tokens": 66445,
+  "output_tokens": 1961,
+  "duration_ms": 19040,
+  "expected_points": 54.28
+}

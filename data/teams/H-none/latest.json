@@ -18,21 +18,21 @@
     "449": 52
   },
   "bank": 2,
-  "free_transfers": 1,
+  "free_transfers": 2,
   "chips_used": [],
   "lineup": {
     "starting_xi": [
       385,
-      449,
-      115,
-      504,
       334,
+      115,
+      449,
+      504,
       156,
       400,
       427,
       453,
-      411,
-      346
+      346,
+      411
     ],
     "bench_order": [
       572,
